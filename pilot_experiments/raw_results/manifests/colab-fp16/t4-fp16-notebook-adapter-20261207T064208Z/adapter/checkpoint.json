@@ -1,0 +1,8 @@
+{
+  "state": "adapter",
+  "adapter_sha256": {
+    "student_adapter.json": "538cd6c09e9a703feaf24a71491f7351b83c258c054baebaa533396ebb9721e7",
+    "adapter_config.json": "deef1085970a7ee1402bae3e2acfec0b8817592c4d054fe0602bbe12ba2dde56",
+    "adapter_model.safetensors": "04f6fbf08c022637dfc0b89b997ccae1b8ee4c99014b2cef5fcfacd5a956c2c8"
+  }
+}

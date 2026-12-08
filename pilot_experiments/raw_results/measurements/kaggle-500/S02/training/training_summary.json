@@ -1,0 +1,87 @@
+{
+  "round_id": "pilot-500",
+  "status": "completed",
+  "stop_reason": "round_questions_limit",
+  "training_finished": true,
+  "round": {
+    "steps": 125,
+    "questions": 500,
+    "sequence_tokens": 306948,
+    "supervised_tokens": 263442,
+    "padding_tokens": 0,
+    "updated_steps": 125,
+    "train_seconds": 165.35187653700314,
+    "peak_allocated": 11339824640,
+    "peak_reserved": 15380512768,
+    "loss_token_sum": 285119.101465106,
+    "mean_loss": 1.0822841515973383,
+    "tokens_per_second": 1856.3321229155201
+  },
+  "global": {
+    "steps": 125,
+    "questions": 500,
+    "sequence_tokens": 306948,
+    "supervised_tokens": 263442,
+    "padding_tokens": 0,
+    "updated_steps": 125,
+    "train_seconds": 165.35187653700314,
+    "peak_allocated": 11339824640,
+    "peak_reserved": 15380512768,
+    "loss_token_sum": 285119.101465106,
+    "mean_loss": 1.0822841515973383,
+    "tokens_per_second": 1856.3321229155201
+  },
+  "budgets": {
+    "round": {
+      "steps": {
+        "limit": null,
+        "actual": 125,
+        "remaining": null
+      },
+      "questions": {
+        "limit": 500,
+        "actual": 500,
+        "remaining": 0
+      },
+      "sequence_tokens": {
+        "limit": null,
+        "actual": 306948,
+        "remaining": null
+      },
+      "supervised_tokens": {
+        "limit": null,
+        "actual": 263442,
+        "remaining": null
+      }
+    },
+    "global": {
+      "steps": {
+        "limit": null,
+        "actual": 125,
+        "remaining": null
+      },
+      "questions": {
+        "limit": null,
+        "actual": 500,
+        "remaining": null
+      },
+      "sequence_tokens": {
+        "limit": null,
+        "actual": 306948,
+        "remaining": null
+      },
+      "supervised_tokens": {
+        "limit": null,
+        "actual": 263442,
+        "remaining": null
+      }
+    }
+  },
+  "checkpoints": [
+    "step-00000010",
+    "step-00000020",
+    "step-00000025",
+    "step-00000063",
+    "step-00000125"
+  ]
+}

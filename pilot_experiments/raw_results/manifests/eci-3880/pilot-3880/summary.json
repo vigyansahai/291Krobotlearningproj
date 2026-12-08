@@ -1,0 +1,326 @@
+{
+  "evaluation_skip_reason": "No validated development file supplied (/fs/student/<host-or-account>/291k/student-pilot-20261206-034607/splits/dev.jsonl); reward and test are not used",
+  "runs": {
+    "integration": {
+      "status": "completed",
+      "reason": null,
+      "process_log": "process-1796558179220036190.log",
+      "wall_seconds": 11.973152126185596
+    },
+    "prepare": {
+      "status": "completed",
+      "wall_seconds": 8.036940326914191,
+      "process_log": "process-1796558191371065442.log"
+    },
+    "smoke": {
+      "status": "completed",
+      "training": {
+        "step": 10,
+        "data_position": 10,
+        "train_seconds": 2.528561213053763,
+        "sequence_tokens": 5674,
+        "supervised_tokens": 4894,
+        "padding_tokens": 0,
+        "peak_allocated": 4886163456,
+        "peak_reserved": 7008681984,
+        "updated_steps": 10,
+        "status": "completed",
+        "checkpoint": "step-0010",
+        "tokens_per_second": 2243.9638679529794
+      },
+      "wall_seconds": 8.820593871176243,
+      "process_log": "process-1796558199599711955.log"
+    },
+    "stress-mathOnly": {
+      "status": "completed",
+      "training": {
+        "step": 1,
+        "data_position": 1,
+        "train_seconds": 1.0609803618863225,
+        "sequence_tokens": 2111,
+        "supervised_tokens": 2040,
+        "padding_tokens": 0,
+        "peak_allocated": 8568638464,
+        "peak_reserved": 9774825472,
+        "updated_steps": 1,
+        "status": "completed",
+        "checkpoint": "step-0001",
+        "tokens_per_second": 1989.6692491525876
+      },
+      "wall_seconds": 6.620013413019478,
+      "process_log": "process-1796558208485339382.log"
+    },
+    "stress-principle": {
+      "status": "completed",
+      "training": {
+        "step": 1,
+        "data_position": 1,
+        "train_seconds": 0.8841362567618489,
+        "sequence_tokens": 1556,
+        "supervised_tokens": 1433,
+        "padding_tokens": 0,
+        "peak_allocated": 6631675904,
+        "peak_reserved": 7405043712,
+        "updated_steps": 1,
+        "status": "completed",
+        "checkpoint": "step-0001",
+        "tokens_per_second": 1759.909728958355
+      },
+      "wall_seconds": 6.369540524668992,
+      "process_log": "process-1796558215170876941.log"
+    },
+    "stress-mistake": {
+      "status": "completed",
+      "training": {
+        "step": 1,
+        "data_position": 1,
+        "train_seconds": 0.8608357505872846,
+        "sequence_tokens": 1534,
+        "supervised_tokens": 1288,
+        "padding_tokens": 0,
+        "peak_allocated": 6559099392,
+        "peak_reserved": 7249854464,
+        "updated_steps": 1,
+        "status": "completed",
+        "checkpoint": "step-0001",
+        "tokens_per_second": 1781.989187778813
+      },
+      "wall_seconds": 6.319825288839638,
+      "process_log": "process-1796558221607551114.log"
+    },
+    "base-eval": {
+      "status": "skipped",
+      "reason": "No validated development file supplied (/fs/student/<host-or-account>/291k/student-pilot-20261206-034607/splits/dev.jsonl); reward and test are not used"
+    },
+    "E01": {
+      "status": "completed",
+      "training": {
+        "step": 100,
+        "data_position": 100,
+        "train_seconds": 21.09052231349051,
+        "sequence_tokens": 53850,
+        "supervised_tokens": 44477,
+        "padding_tokens": 0,
+        "peak_allocated": 6038184960,
+        "peak_reserved": 9755951104,
+        "updated_steps": 100,
+        "status": "completed",
+        "checkpoint": "step-0100",
+        "tokens_per_second": 2553.2795821540635
+      },
+      "evaluation": {
+        "status": "skipped",
+        "reason": "Development baseline unavailable or save window reached"
+      },
+      "wall_seconds": 28.12192364130169,
+      "process_log": "process-1796558228045415847.log"
+    },
+    "E02": {
+      "status": "completed",
+      "training": {
+        "step": 100,
+        "data_position": 100,
+        "train_seconds": 21.922628104686737,
+        "sequence_tokens": 57516,
+        "supervised_tokens": 48143,
+        "padding_tokens": 0,
+        "peak_allocated": 6554308096,
+        "peak_reserved": 9976152064,
+        "updated_steps": 100,
+        "status": "completed",
+        "checkpoint": "step-0100",
+        "tokens_per_second": 2623.590553347202
+      },
+      "evaluation": {
+        "status": "skipped",
+        "reason": "Development baseline unavailable or save window reached"
+      },
+      "wall_seconds": 29.722496916539967,
+      "process_log": "process-1796558256259253593.log"
+    },
+    "E03": {
+      "status": "completed",
+      "training": {
+        "step": 100,
+        "data_position": 100,
+        "train_seconds": 21.77163816522807,
+        "sequence_tokens": 56755,
+        "supervised_tokens": 47382,
+        "padding_tokens": 0,
+        "peak_allocated": 6219947520,
+        "peak_reserved": 7683964928,
+        "updated_steps": 100,
+        "status": "completed",
+        "checkpoint": "step-0100",
+        "tokens_per_second": 2606.831859379538
+      },
+      "evaluation": {
+        "status": "skipped",
+        "reason": "Development baseline unavailable or save window reached"
+      },
+      "wall_seconds": 28.723867647349834,
+      "process_log": "process-1796558286083840212.log"
+    },
+    "E04": {
+      "status": "completed",
+      "training": {
+        "step": 100,
+        "data_position": 100,
+        "train_seconds": 21.894346858374774,
+        "sequence_tokens": 57516,
+        "supervised_tokens": 48143,
+        "padding_tokens": 0,
+        "peak_allocated": 6550179328,
+        "peak_reserved": 9974054912,
+        "updated_steps": 100,
+        "status": "completed",
+        "checkpoint": "step-0100",
+        "tokens_per_second": 2626.9794834276886
+      },
+      "evaluation": {
+        "status": "skipped",
+        "reason": "Development baseline unavailable or save window reached"
+      },
+      "wall_seconds": 28.77395409345627,
+      "process_log": "process-1796558314922120781.log"
+    },
+    "E05": {
+      "status": "completed",
+      "training": {
+        "step": 100,
+        "data_position": 100,
+        "train_seconds": 25.44832550920546,
+        "sequence_tokens": 57516,
+        "supervised_tokens": 48143,
+        "padding_tokens": 0,
+        "peak_allocated": 7087099392,
+        "peak_reserved": 9435086848,
+        "updated_steps": 100,
+        "status": "completed",
+        "checkpoint": "step-0100",
+        "tokens_per_second": 2260.1094118823125
+      },
+      "evaluation": {
+        "status": "skipped",
+        "reason": "Development baseline unavailable or save window reached"
+      },
+      "wall_seconds": 33.473069885745645,
+      "process_log": "process-1796558343816525551.log"
+    },
+    "E06": {
+      "status": "completed",
+      "training": {
+        "step": 100,
+        "data_position": 100,
+        "train_seconds": 21.924943641759455,
+        "sequence_tokens": 57516,
+        "supervised_tokens": 48143,
+        "padding_tokens": 0,
+        "peak_allocated": 6562565632,
+        "peak_reserved": 9982443520,
+        "updated_steps": 100,
+        "status": "completed",
+        "checkpoint": "step-0100",
+        "tokens_per_second": 2623.3134707106774
+      },
+      "evaluation": {
+        "status": "skipped",
+        "reason": "Development baseline unavailable or save window reached"
+      },
+      "wall_seconds": 29.523101206868887,
+      "process_log": "process-1796558377421130909.log"
+    },
+    "E07": {
+      "status": "completed",
+      "training": {
+        "step": 100,
+        "data_position": 100,
+        "train_seconds": 33.353949640877545,
+        "sequence_tokens": 57516,
+        "supervised_tokens": 48143,
+        "padding_tokens": 0,
+        "peak_allocated": 7976326656,
+        "peak_reserved": 9179234304,
+        "updated_steps": 100,
+        "status": "completed",
+        "checkpoint": "step-0100",
+        "tokens_per_second": 1724.4134688477857
+      },
+      "evaluation": {
+        "status": "skipped",
+        "reason": "Development baseline unavailable or save window reached"
+      },
+      "wall_seconds": 41.92614770587534,
+      "process_log": "process-1796558407116050847.log"
+    },
+    "E08": {
+      "status": "completed",
+      "training": {
+        "step": 100,
+        "data_position": 100,
+        "train_seconds": 21.91099584568292,
+        "sequence_tokens": 57516,
+        "supervised_tokens": 48143,
+        "padding_tokens": 0,
+        "peak_allocated": 6554308096,
+        "peak_reserved": 9976152064,
+        "updated_steps": 100,
+        "status": "completed",
+        "checkpoint": "step-0100",
+        "tokens_per_second": 2624.9833830045777
+      },
+      "evaluation": {
+        "status": "skipped",
+        "reason": "Development baseline unavailable or save window reached"
+      },
+      "wall_seconds": 29.172306426800787,
+      "process_log": "process-1796558449177260189.log"
+    },
+    "E09": {
+      "status": "completed",
+      "training": {
+        "step": 100,
+        "data_position": 100,
+        "train_seconds": 21.883212885819376,
+        "sequence_tokens": 57516,
+        "supervised_tokens": 48143,
+        "padding_tokens": 0,
+        "peak_allocated": 6554308096,
+        "peak_reserved": 9976152064,
+        "updated_steps": 100,
+        "status": "completed",
+        "checkpoint": "step-0100",
+        "tokens_per_second": 2628.316065840184
+      },
+      "evaluation": {
+        "status": "skipped",
+        "reason": "Development baseline unavailable or save window reached"
+      },
+      "wall_seconds": 29.873759183101356,
+      "process_log": "process-1796558478498816202.log"
+    },
+    "E10": {
+      "status": "completed",
+      "training": {
+        "step": 100,
+        "data_position": 100,
+        "train_seconds": 22.50346601009369,
+        "sequence_tokens": 59133,
+        "supervised_tokens": 48143,
+        "padding_tokens": 0,
+        "peak_allocated": 6609646080,
+        "peak_reserved": 9904848896,
+        "updated_steps": 100,
+        "status": "completed",
+        "checkpoint": "step-0100",
+        "tokens_per_second": 2627.7285451706207
+      },
+      "evaluation": {
+        "status": "skipped",
+        "reason": "Development baseline unavailable or save window reached"
+      },
+      "wall_seconds": 29.823568996973336,
+      "process_log": "process-1796558508512706265.log"
+    }
+  }
+}

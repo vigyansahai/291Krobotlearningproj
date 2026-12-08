@@ -1,0 +1,832 @@
+{
+  "status": "passed",
+  "identity": {
+    "runtime": {
+      "device": "Tesla T4",
+      "device_bytes": 15636037632,
+      "device_capability": [
+        7,
+        5
+      ],
+      "runtime": {
+        "system": "Linux",
+        "cuda": "13.0",
+        "cudnn": 92700,
+        "driver": [
+          "580.178.04"
+        ],
+        "native_bf16": false,
+        "matmul_precision": "highest",
+        "tf32_cudnn": true,
+        "grader_versions": {
+          "sympy": "1.14.0",
+          "latex2sympy2-extended": "1.11.0"
+        },
+        "sdpa": {
+          "flash": true,
+          "mem_efficient": true,
+          "math": true,
+          "cudnn": true
+        }
+      },
+      "python": "3.13.16",
+      "model_sha256": {
+        "config.json": "660db3b73d788119c04535e48cf9be5f55bc3100841a718637ae695b442f27dd",
+        "generation_config.json": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2",
+        "model.safetensors": "f47f71177f32bcd101b7573ec9171e6a57f4f4d31148d38e382306f42996874b",
+        "tokenizer_config.json": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101",
+        "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+      }
+    },
+    "packages": {
+      "torch": "2.11.0+cu130",
+      "transformers": "5.20.2",
+      "peft": "0.21.2",
+      "accelerate": "1.15.0",
+      "tokenizers": "0.23.3",
+      "safetensors": "0.8.0",
+      "jinja2": "3.1.6",
+      "math-verify": "0.9.0",
+      "antlr4-python3-runtime": "4.13.2",
+      "pyarrow": "23.0.1"
+    },
+    "sha256": {
+      "student/__init__.py": "046e8582929570672cd8e290cd86169fdd9ebcc51ead5ab69a24edf97f22648c",
+      "student/data.py": "d661fcb0863e021540c113c23a6b2f80fb689f07628a9a102b08981bd6ff07cb",
+      "student/encode.py": "346ae01996f6b4db79d88a3ed2d202646b8697dc8e7ea71ad96e9b491449f473",
+      "student/model.py": "c12bbaf10576e5ea3f26271ba4259af8eb7258f0356a3b33fc051e09f3ffa1c8",
+      "student/train.py": "9f86bc523e556335a780b9d91f6c51bbd4f77fdb02f7386eacbf0b54b05eeae2",
+      "student/rounds.py": "7989ba41943ee849fd9331f78daef5bd6404fe9901756d401db9347d1246001c",
+      "student/controller_backend.py": "2c4ccb749cf6d4a1f7ab2bcfbfc03e917c1100105c7555733f43f5e01a6df418",
+      "student/kaggle_fp16.py": "2b7662e1770d974a9f08a12ab0c6bc60deb8cf3eadcc364e28458e61c40f76a9",
+      "student/templates/qwen3_training.jinja": "1907918feb7afcf18fac8db1a419985b4773ac434e353cfae91b1949dcbf592b",
+      "local_experiments/pilot_500/run.py": "799803b67211550884ae8887ff095461714550511d5ef9fafe1296ddfd7ec510",
+      "student/pilot_reference/e02/E02/config.json": "b852c10973db2cd01cc74a1567a94e90600602d7f264f765ff3c81941d3b4440",
+      "local_experiments/pilot_500/questions.json": "21dc34b73d1f87a6a23479b6eb897a4a13cd782d07df3d6ecc1fb6d506328db0",
+      "local_experiments/pilot_500/matrix.json": "09ea06b27a3a043fd20a3a586956575e221c5aa23257a3b941a7e4e295a36194",
+      "teacher_outputs/principle.jsonl": "2ff51cc0b839161b838aade234a7a949579d24517525e16c9c2073adc7adf8a5"
+    }
+  },
+  "cases": {
+    "accumulation-1": {
+      "question_ids": [
+        "train/algebra/498",
+        "train/intermediate_algebra/243"
+      ],
+      "restore": {
+        "tensor_exact": {
+          "weights": true,
+          "exp_avg": true,
+          "exp_avg_sq": true
+        },
+        "counters_exact": true,
+        "cuda_rng_exact": true,
+        "scaler_exact": true,
+        "scaler_saved": {
+          "scale": 4096.0,
+          "growth_factor": 2.0,
+          "backoff_factor": 0.5,
+          "growth_interval": 2000,
+          "_growth_tracker": 1
+        }
+      },
+      "continuation": {
+        "steps": [
+          {
+            "event": "step",
+            "step": 1,
+            "round_id": "check",
+            "round_step": 1,
+            "question_ids": [
+              "train/algebra/498"
+            ],
+            "strategies": [
+              "principle"
+            ],
+            "loss": 1.7599824666976929,
+            "gradient_norm": 1.8392224311828613,
+            "gradient_finite": true,
+            "adapter_updated": true,
+            "base_frozen": true,
+            "learning_rates": [
+              0.0002
+            ],
+            "seconds": 0.9678399469999022,
+            "sequence_tokens": 208,
+            "supervised_tokens": 172,
+            "padding_tokens": 0,
+            "tokens_per_second": 214.91156739784893,
+            "peak_allocated": 2078256640,
+            "peak_reserved": 2241855488,
+            "round": {
+              "steps": 1,
+              "questions": 1,
+              "sequence_tokens": 208,
+              "supervised_tokens": 172,
+              "padding_tokens": 0,
+              "updated_steps": 1,
+              "train_seconds": 0.9678399469999022,
+              "peak_allocated": 2078256640,
+              "peak_reserved": 2241855488,
+              "loss_token_sum": 302.7169842720032
+            },
+            "global": {
+              "steps": 1,
+              "questions": 1,
+              "sequence_tokens": 208,
+              "supervised_tokens": 172,
+              "padding_tokens": 0,
+              "updated_steps": 1,
+              "train_seconds": 0.9678399469999022,
+              "peak_allocated": 2078256640,
+              "peak_reserved": 2241855488,
+              "loss_token_sum": 302.7169842720032
+            },
+            "checkpoint_triggers": [
+              {
+                "type": "threshold",
+                "scope": "global",
+                "metric": "steps",
+                "target": 1,
+                "actual": 1,
+                "overshoot": 0
+              }
+            ]
+          },
+          {
+            "event": "step",
+            "step": 2,
+            "round_id": "check",
+            "round_step": 2,
+            "question_ids": [
+              "train/intermediate_algebra/243"
+            ],
+            "strategies": [
+              "principle"
+            ],
+            "loss": 1.6296601295471191,
+            "gradient_norm": 1.2348828315734863,
+            "gradient_finite": true,
+            "adapter_updated": true,
+            "base_frozen": true,
+            "learning_rates": [
+              0.0002
+            ],
+            "seconds": 0.2609382219998224,
+            "sequence_tokens": 571,
+            "supervised_tokens": 493,
+            "padding_tokens": 0,
+            "tokens_per_second": 2188.257418265035,
+            "peak_allocated": 3931790336,
+            "peak_reserved": 4206886912,
+            "round": {
+              "steps": 2,
+              "questions": 2,
+              "sequence_tokens": 779,
+              "supervised_tokens": 665,
+              "padding_tokens": 0,
+              "updated_steps": 2,
+              "train_seconds": 1.2287781689997246,
+              "peak_allocated": 3931790336,
+              "peak_reserved": 4206886912,
+              "loss_token_sum": 1106.139428138733
+            },
+            "global": {
+              "steps": 2,
+              "questions": 2,
+              "sequence_tokens": 779,
+              "supervised_tokens": 665,
+              "padding_tokens": 0,
+              "updated_steps": 2,
+              "train_seconds": 1.2287781689997246,
+              "peak_allocated": 3931790336,
+              "peak_reserved": 4206886912,
+              "loss_token_sum": 1106.139428138733
+            },
+            "checkpoint_triggers": [
+              {
+                "type": "round_end",
+                "reason": "data_exhausted"
+              },
+              {
+                "type": "training_end",
+                "reason": "data_exhausted"
+              }
+            ]
+          }
+        ],
+        "live_last_step": {
+          "event": "step",
+          "step": 2,
+          "round_id": "check",
+          "round_step": 2,
+          "question_ids": [
+            "train/intermediate_algebra/243"
+          ],
+          "strategies": [
+            "principle"
+          ],
+          "loss": 1.6296601295471191,
+          "gradient_norm": 1.2348828315734863,
+          "gradient_finite": true,
+          "adapter_updated": true,
+          "base_frozen": true,
+          "learning_rates": [
+            0.0002
+          ],
+          "seconds": 0.3118791039996722,
+          "sequence_tokens": 571,
+          "supervised_tokens": 493,
+          "padding_tokens": 0,
+          "tokens_per_second": 1830.8376312399566,
+          "peak_allocated": 3935159296,
+          "peak_reserved": 4320133120,
+          "round": {
+            "steps": 2,
+            "questions": 2,
+            "sequence_tokens": 779,
+            "supervised_tokens": 665,
+            "padding_tokens": 0,
+            "updated_steps": 2,
+            "train_seconds": 1.2797190509995744,
+            "peak_allocated": 3935159296,
+            "peak_reserved": 4320133120,
+            "loss_token_sum": 1106.139428138733
+          },
+          "global": {
+            "steps": 2,
+            "questions": 2,
+            "sequence_tokens": 779,
+            "supervised_tokens": 665,
+            "padding_tokens": 0,
+            "updated_steps": 2,
+            "train_seconds": 1.2797190509995744,
+            "peak_allocated": 3935159296,
+            "peak_reserved": 4320133120,
+            "loss_token_sum": 1106.139428138733
+          },
+          "checkpoint_triggers": [
+            {
+              "type": "round_end",
+              "reason": "data_exhausted"
+            },
+            {
+              "type": "training_end",
+              "reason": "data_exhausted"
+            }
+          ]
+        },
+        "max_abs_tensor_difference": {
+          "weights": 0.0,
+          "exp_avg": 0.0,
+          "exp_avg_sq": 0.0,
+          "gradients": 0.0
+        },
+        "tensor_atol": 2e-06,
+        "loss_abs_difference": 0.0,
+        "loss_atol": 0.0003,
+        "scaler_initial": {
+          "scale": 4096,
+          "growth_factor": 2.0,
+          "backoff_factor": 0.5,
+          "growth_interval": 2000,
+          "_growth_tracker": 0
+        },
+        "scaler_final": {
+          "scale": 4096.0,
+          "growth_factor": 2.0,
+          "backoff_factor": 0.5,
+          "growth_interval": 2000,
+          "_growth_tracker": 2
+        },
+        "scaler_exact": true
+      }
+    },
+    "accumulation-4": {
+      "question_ids": [
+        "train/algebra/498",
+        "train/prealgebra/56",
+        "train/prealgebra/498",
+        "train/counting_and_probability/157",
+        "train/intermediate_algebra/243",
+        "train/intermediate_algebra/64",
+        "train/number_theory/227",
+        "train/counting_and_probability/369"
+      ],
+      "restore": {
+        "tensor_exact": {
+          "weights": true,
+          "exp_avg": true,
+          "exp_avg_sq": true
+        },
+        "counters_exact": true,
+        "cuda_rng_exact": true,
+        "scaler_exact": true,
+        "scaler_saved": {
+          "scale": 4096.0,
+          "growth_factor": 2.0,
+          "backoff_factor": 0.5,
+          "growth_interval": 2000,
+          "_growth_tracker": 1
+        }
+      },
+      "continuation": {
+        "steps": [
+          {
+            "event": "step",
+            "step": 1,
+            "round_id": "check",
+            "round_step": 1,
+            "question_ids": [
+              "train/algebra/498",
+              "train/prealgebra/56",
+              "train/prealgebra/498",
+              "train/counting_and_probability/157"
+            ],
+            "strategies": [
+              "principle",
+              "principle",
+              "principle",
+              "principle"
+            ],
+            "loss": 2.0596184730529785,
+            "gradient_norm": 1.3955130577087402,
+            "gradient_finite": true,
+            "adapter_updated": true,
+            "base_frozen": true,
+            "learning_rates": [
+              0.0002
+            ],
+            "seconds": 0.739073857999756,
+            "sequence_tokens": 996,
+            "supervised_tokens": 799,
+            "padding_tokens": 0,
+            "tokens_per_second": 1347.6325663792168,
+            "peak_allocated": 2430507520,
+            "peak_reserved": 2709520384,
+            "round": {
+              "steps": 1,
+              "questions": 4,
+              "sequence_tokens": 996,
+              "supervised_tokens": 799,
+              "padding_tokens": 0,
+              "updated_steps": 1,
+              "train_seconds": 0.739073857999756,
+              "peak_allocated": 2430507520,
+              "peak_reserved": 2709520384,
+              "loss_token_sum": 1645.6351599693298
+            },
+            "global": {
+              "steps": 1,
+              "questions": 4,
+              "sequence_tokens": 996,
+              "supervised_tokens": 799,
+              "padding_tokens": 0,
+              "updated_steps": 1,
+              "train_seconds": 0.739073857999756,
+              "peak_allocated": 2430507520,
+              "peak_reserved": 2709520384,
+              "loss_token_sum": 1645.6351599693298
+            },
+            "checkpoint_triggers": [
+              {
+                "type": "threshold",
+                "scope": "global",
+                "metric": "steps",
+                "target": 1,
+                "actual": 1,
+                "overshoot": 0
+              }
+            ]
+          },
+          {
+            "event": "step",
+            "step": 2,
+            "round_id": "check",
+            "round_step": 2,
+            "question_ids": [
+              "train/intermediate_algebra/243",
+              "train/intermediate_algebra/64",
+              "train/number_theory/227",
+              "train/counting_and_probability/369"
+            ],
+            "strategies": [
+              "principle",
+              "principle",
+              "principle",
+              "principle"
+            ],
+            "loss": 1.538740634918213,
+            "gradient_norm": 0.9565526247024536,
+            "gradient_finite": true,
+            "adapter_updated": true,
+            "base_frozen": true,
+            "learning_rates": [
+              0.0002
+            ],
+            "seconds": 0.988727211999958,
+            "sequence_tokens": 2289,
+            "supervised_tokens": 1948,
+            "padding_tokens": 0,
+            "tokens_per_second": 2315.097604494876,
+            "peak_allocated": 3982345216,
+            "peak_reserved": 5259657216,
+            "round": {
+              "steps": 2,
+              "questions": 8,
+              "sequence_tokens": 3285,
+              "supervised_tokens": 2747,
+              "padding_tokens": 0,
+              "updated_steps": 2,
+              "train_seconds": 1.727801069999714,
+              "peak_allocated": 3982345216,
+              "peak_reserved": 5259657216,
+              "loss_token_sum": 4643.1019167900085
+            },
+            "global": {
+              "steps": 2,
+              "questions": 8,
+              "sequence_tokens": 3285,
+              "supervised_tokens": 2747,
+              "padding_tokens": 0,
+              "updated_steps": 2,
+              "train_seconds": 1.727801069999714,
+              "peak_allocated": 3982345216,
+              "peak_reserved": 5259657216,
+              "loss_token_sum": 4643.1019167900085
+            },
+            "checkpoint_triggers": [
+              {
+                "type": "round_end",
+                "reason": "data_exhausted"
+              },
+              {
+                "type": "training_end",
+                "reason": "data_exhausted"
+              }
+            ]
+          }
+        ],
+        "live_last_step": {
+          "event": "step",
+          "step": 2,
+          "round_id": "check",
+          "round_step": 2,
+          "question_ids": [
+            "train/intermediate_algebra/243",
+            "train/intermediate_algebra/64",
+            "train/number_theory/227",
+            "train/counting_and_probability/369"
+          ],
+          "strategies": [
+            "principle",
+            "principle",
+            "principle",
+            "principle"
+          ],
+          "loss": 1.538740634918213,
+          "gradient_norm": 0.9565526247024536,
+          "gradient_finite": true,
+          "adapter_updated": true,
+          "base_frozen": true,
+          "learning_rates": [
+            0.0002
+          ],
+          "seconds": 0.9884526690002531,
+          "sequence_tokens": 2289,
+          "supervised_tokens": 1948,
+          "padding_tokens": 0,
+          "tokens_per_second": 2315.7406234889877,
+          "peak_allocated": 3961574400,
+          "peak_reserved": 5356126208,
+          "round": {
+            "steps": 2,
+            "questions": 8,
+            "sequence_tokens": 3285,
+            "supervised_tokens": 2747,
+            "padding_tokens": 0,
+            "updated_steps": 2,
+            "train_seconds": 1.727526527000009,
+            "peak_allocated": 3961574400,
+            "peak_reserved": 5356126208,
+            "loss_token_sum": 4643.1019167900085
+          },
+          "global": {
+            "steps": 2,
+            "questions": 8,
+            "sequence_tokens": 3285,
+            "supervised_tokens": 2747,
+            "padding_tokens": 0,
+            "updated_steps": 2,
+            "train_seconds": 1.727526527000009,
+            "peak_allocated": 3961574400,
+            "peak_reserved": 5356126208,
+            "loss_token_sum": 4643.1019167900085
+          },
+          "checkpoint_triggers": [
+            {
+              "type": "round_end",
+              "reason": "data_exhausted"
+            },
+            {
+              "type": "training_end",
+              "reason": "data_exhausted"
+            }
+          ]
+        },
+        "max_abs_tensor_difference": {
+          "weights": 0.0,
+          "exp_avg": 0.0,
+          "exp_avg_sq": 0.0,
+          "gradients": 0.0
+        },
+        "tensor_atol": 2e-06,
+        "loss_abs_difference": 0.0,
+        "loss_atol": 0.0003,
+        "scaler_initial": {
+          "scale": 4096,
+          "growth_factor": 2.0,
+          "backoff_factor": 0.5,
+          "growth_interval": 2000,
+          "_growth_tracker": 0
+        },
+        "scaler_final": {
+          "scale": 4096.0,
+          "growth_factor": 2.0,
+          "backoff_factor": 0.5,
+          "growth_interval": 2000,
+          "_growth_tracker": 2
+        },
+        "scaler_exact": true
+      }
+    },
+    "long-stress": {
+      "metrics": {
+        "round_id": "long-stress",
+        "status": "completed",
+        "stop_reason": "data_exhausted",
+        "training_finished": true,
+        "round": {
+          "steps": 2,
+          "questions": 8,
+          "sequence_tokens": 11097,
+          "supervised_tokens": 9715,
+          "padding_tokens": 0,
+          "updated_steps": 2,
+          "train_seconds": 7.15270014600037,
+          "peak_allocated": 11330027008,
+          "peak_reserved": 12132024320,
+          "loss_token_sum": 15591.359927892685,
+          "mean_loss": 1.604874928244229,
+          "tokens_per_second": 1551.4420811006867
+        },
+        "global": {
+          "steps": 2,
+          "questions": 8,
+          "sequence_tokens": 11097,
+          "supervised_tokens": 9715,
+          "padding_tokens": 0,
+          "updated_steps": 2,
+          "train_seconds": 7.15270014600037,
+          "peak_allocated": 11330027008,
+          "peak_reserved": 12132024320,
+          "loss_token_sum": 15591.359927892685,
+          "mean_loss": 1.604874928244229,
+          "tokens_per_second": 1551.4420811006867
+        },
+        "budgets": {
+          "round": {
+            "steps": {
+              "limit": null,
+              "actual": 2,
+              "remaining": null
+            },
+            "questions": {
+              "limit": null,
+              "actual": 8,
+              "remaining": null
+            },
+            "sequence_tokens": {
+              "limit": null,
+              "actual": 11097,
+              "remaining": null
+            },
+            "supervised_tokens": {
+              "limit": null,
+              "actual": 9715,
+              "remaining": null
+            }
+          },
+          "global": {
+            "steps": {
+              "limit": null,
+              "actual": 2,
+              "remaining": null
+            },
+            "questions": {
+              "limit": null,
+              "actual": 8,
+              "remaining": null
+            },
+            "sequence_tokens": {
+              "limit": null,
+              "actual": 11097,
+              "remaining": null
+            },
+            "supervised_tokens": {
+              "limit": null,
+              "actual": 9715,
+              "remaining": null
+            }
+          }
+        },
+        "checkpoints": []
+      },
+      "steps": [
+        {
+          "event": "step",
+          "step": 1,
+          "round_id": "long-stress",
+          "round_step": 1,
+          "question_ids": [
+            "train/intermediate_algebra/837",
+            "train/intermediate_algebra/221",
+            "train/counting_and_probability/424",
+            "train/intermediate_algebra/912"
+          ],
+          "strategies": [
+            "principle",
+            "principle",
+            "principle",
+            "principle"
+          ],
+          "loss": 1.7039904594421387,
+          "gradient_norm": 0.9215930104255676,
+          "gradient_finite": true,
+          "adapter_updated": true,
+          "base_frozen": true,
+          "learning_rates": [
+            0.0002
+          ],
+          "seconds": 3.9728207580001254,
+          "sequence_tokens": 5933,
+          "supervised_tokens": 5316,
+          "padding_tokens": 0,
+          "tokens_per_second": 1493.3973520080497,
+          "peak_allocated": 11330027008,
+          "peak_reserved": 12129927168,
+          "round": {
+            "steps": 1,
+            "questions": 4,
+            "sequence_tokens": 5933,
+            "supervised_tokens": 5316,
+            "padding_tokens": 0,
+            "updated_steps": 1,
+            "train_seconds": 3.9728207580001254,
+            "peak_allocated": 11330027008,
+            "peak_reserved": 12129927168,
+            "loss_token_sum": 9058.41328239441
+          },
+          "global": {
+            "steps": 1,
+            "questions": 4,
+            "sequence_tokens": 5933,
+            "supervised_tokens": 5316,
+            "padding_tokens": 0,
+            "updated_steps": 1,
+            "train_seconds": 3.9728207580001254,
+            "peak_allocated": 11330027008,
+            "peak_reserved": 12129927168,
+            "loss_token_sum": 9058.41328239441
+          },
+          "checkpoint_triggers": []
+        },
+        {
+          "event": "step",
+          "step": 2,
+          "round_id": "long-stress",
+          "round_step": 2,
+          "question_ids": [
+            "train/number_theory/588",
+            "train/intermediate_algebra/140",
+            "train/precalculus/528",
+            "train/precalculus/195"
+          ],
+          "strategies": [
+            "principle",
+            "principle",
+            "principle",
+            "principle"
+          ],
+          "loss": 1.485098123550415,
+          "gradient_norm": 0.7966875433921814,
+          "gradient_finite": true,
+          "adapter_updated": true,
+          "base_frozen": true,
+          "learning_rates": [
+            0.0002
+          ],
+          "seconds": 3.179879388000245,
+          "sequence_tokens": 5164,
+          "supervised_tokens": 4399,
+          "padding_tokens": 0,
+          "tokens_per_second": 1623.9609651507958,
+          "peak_allocated": 11330027008,
+          "peak_reserved": 12132024320,
+          "round": {
+            "steps": 2,
+            "questions": 8,
+            "sequence_tokens": 11097,
+            "supervised_tokens": 9715,
+            "padding_tokens": 0,
+            "updated_steps": 2,
+            "train_seconds": 7.15270014600037,
+            "peak_allocated": 11330027008,
+            "peak_reserved": 12132024320,
+            "loss_token_sum": 15591.359927892685
+          },
+          "global": {
+            "steps": 2,
+            "questions": 8,
+            "sequence_tokens": 11097,
+            "supervised_tokens": 9715,
+            "padding_tokens": 0,
+            "updated_steps": 2,
+            "train_seconds": 7.15270014600037,
+            "peak_allocated": 11330027008,
+            "peak_reserved": 12132024320,
+            "loss_token_sum": 15591.359927892685
+          },
+          "checkpoint_triggers": []
+        }
+      ]
+    }
+  },
+  "long_inputs": [
+    {
+      "id": "train/intermediate_algebra/837",
+      "sequence_tokens": 1556,
+      "solution_tokens": 1432,
+      "supervised_tokens": 1433,
+      "padding_tokens": 0,
+      "positions": 1556
+    },
+    {
+      "id": "train/intermediate_algebra/221",
+      "sequence_tokens": 1530,
+      "solution_tokens": 1405,
+      "supervised_tokens": 1406,
+      "padding_tokens": 0,
+      "positions": 1530
+    },
+    {
+      "id": "train/counting_and_probability/424",
+      "sequence_tokens": 1446,
+      "solution_tokens": 1205,
+      "supervised_tokens": 1206,
+      "padding_tokens": 0,
+      "positions": 1446
+    },
+    {
+      "id": "train/intermediate_algebra/912",
+      "sequence_tokens": 1401,
+      "solution_tokens": 1270,
+      "supervised_tokens": 1271,
+      "padding_tokens": 0,
+      "positions": 1401
+    },
+    {
+      "id": "train/number_theory/588",
+      "sequence_tokens": 1344,
+      "solution_tokens": 1110,
+      "supervised_tokens": 1111,
+      "padding_tokens": 0,
+      "positions": 1344
+    },
+    {
+      "id": "train/intermediate_algebra/140",
+      "sequence_tokens": 1283,
+      "solution_tokens": 1073,
+      "supervised_tokens": 1074,
+      "padding_tokens": 0,
+      "positions": 1283
+    },
+    {
+      "id": "train/precalculus/528",
+      "sequence_tokens": 1273,
+      "solution_tokens": 1002,
+      "supervised_tokens": 1003,
+      "padding_tokens": 0,
+      "positions": 1273
+    },
+    {
+      "id": "train/precalculus/195",
+      "sequence_tokens": 1264,
+      "solution_tokens": 1210,
+      "supervised_tokens": 1211,
+      "padding_tokens": 0,
+      "positions": 1264
+    }
+  ],
+  "active_case": "long-sample stress"
+}

@@ -1,0 +1,20 @@
+{
+  "status": "completed",
+  "completed": 30,
+  "planned": 30,
+  "correct": 3,
+  "truncated": 0,
+  "generated_tokens": 17408,
+  "generation_seconds": 597.516549099998,
+  "tokens_per_second": 29.133921104311817,
+  "generation_questions_per_second": 0.0502078144031109,
+  "accuracy": 0.1,
+  "peak_allocated_bytes": 1623735808,
+  "peak_reserved_bytes": 1843396608,
+  "decode_slots": 22568,
+  "decode_slots_per_second": 37.76966518164689,
+  "input_seconds": 0.06280355400122062,
+  "postprocess_seconds": 0.964991575001477,
+  "max_generated_tokens": 1609,
+  "attempt_answer_write_seconds": 0.10246654999809834
+}

@@ -1,0 +1,22 @@
+{
+  "adapter": {
+    "status": "completed",
+    "completed": 8,
+    "planned": 8,
+    "correct": 0,
+    "truncated": 0,
+    "generated_tokens": 6514,
+    "generation_seconds": 388.74037640999995,
+    "tokens_per_second": 16.756684911807977,
+    "generation_questions_per_second": 0.02057928757974575,
+    "accuracy": 0.0,
+    "peak_allocated_bytes": 1446330880,
+    "peak_reserved_bytes": 1602224128,
+    "decode_slots": 6514,
+    "decode_slots_per_second": 16.756684911807977,
+    "input_seconds": 0.03699071299934076,
+    "postprocess_seconds": 0.07935771800066505,
+    "max_generated_tokens": 1541,
+    "attempt_answer_write_seconds": 0.04054045300017606
+  }
+}

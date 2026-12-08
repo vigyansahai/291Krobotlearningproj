@@ -1,0 +1,146 @@
+{
+  "status": "failed",
+  "identity": {
+    "runtime": {
+      "device": "Tesla T4",
+      "device_bytes": 15636037632,
+      "device_capability": [
+        7,
+        5
+      ],
+      "runtime": {
+        "system": "Linux",
+        "cuda": "13.0",
+        "cudnn": 92700,
+        "driver": [
+          "580.178.04"
+        ],
+        "native_bf16": false,
+        "matmul_precision": "highest",
+        "tf32_cudnn": true,
+        "grader_versions": {
+          "sympy": "1.14.0",
+          "latex2sympy2-extended": "1.11.0"
+        },
+        "sdpa": {
+          "flash": true,
+          "mem_efficient": true,
+          "math": true,
+          "cudnn": true
+        }
+      },
+      "python": "3.13.16",
+      "model_sha256": {
+        "config.json": "660db3b73d788119c04535e48cf9be5f55bc3100841a718637ae695b442f27dd",
+        "generation_config.json": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2",
+        "model.safetensors": "f47f71177f32bcd101b7573ec9171e6a57f4f4d31148d38e382306f42996874b",
+        "tokenizer_config.json": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101",
+        "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+      }
+    },
+    "packages": {
+      "torch": "2.11.0+cu130",
+      "transformers": "5.20.2",
+      "peft": "0.21.2",
+      "accelerate": "1.15.0",
+      "tokenizers": "0.23.3",
+      "safetensors": "0.8.0",
+      "jinja2": "3.1.6",
+      "math-verify": "0.9.0",
+      "antlr4-python3-runtime": "4.13.2",
+      "pyarrow": "23.0.1"
+    },
+    "sha256": {
+      "student/__init__.py": "046e8582929570672cd8e290cd86169fdd9ebcc51ead5ab69a24edf97f22648c",
+      "student/data.py": "d661fcb0863e021540c113c23a6b2f80fb689f07628a9a102b08981bd6ff07cb",
+      "student/encode.py": "346ae01996f6b4db79d88a3ed2d202646b8697dc8e7ea71ad96e9b491449f473",
+      "student/model.py": "c12bbaf10576e5ea3f26271ba4259af8eb7258f0356a3b33fc051e09f3ffa1c8",
+      "student/train.py": "9f86bc523e556335a780b9d91f6c51bbd4f77fdb02f7386eacbf0b54b05eeae2",
+      "student/rounds.py": "7989ba41943ee849fd9331f78daef5bd6404fe9901756d401db9347d1246001c",
+      "student/controller_backend.py": "2c4ccb749cf6d4a1f7ab2bcfbfc03e917c1100105c7555733f43f5e01a6df418",
+      "student/kaggle_fp16.py": "2b7662e1770d974a9f08a12ab0c6bc60deb8cf3eadcc364e28458e61c40f76a9",
+      "student/templates/qwen3_training.jinja": "1907918feb7afcf18fac8db1a419985b4773ac434e353cfae91b1949dcbf592b",
+      "local_experiments/pilot_500/run.py": "799803b67211550884ae8887ff095461714550511d5ef9fafe1296ddfd7ec510",
+      "student/pilot_reference/e02/E02/config.json": "b852c10973db2cd01cc74a1567a94e90600602d7f264f765ff3c81941d3b4440",
+      "local_experiments/pilot_500/questions.json": "21dc34b73d1f87a6a23479b6eb897a4a13cd782d07df3d6ecc1fb6d506328db0",
+      "local_experiments/pilot_500/matrix.json": "09ea06b27a3a043fd20a3a586956575e221c5aa23257a3b941a7e4e295a36194",
+      "teacher_outputs/principle.jsonl": "2ff51cc0b839161b838aade234a7a949579d24517525e16c9c2073adc7adf8a5"
+    }
+  },
+  "cases": {
+    "accumulation-1": {
+      "question_ids": [
+        "train/algebra/498",
+        "train/intermediate_algebra/243"
+      ]
+    }
+  },
+  "long_inputs": [
+    {
+      "id": "train/intermediate_algebra/837",
+      "sequence_tokens": 1556,
+      "solution_tokens": 1432,
+      "supervised_tokens": 1433,
+      "padding_tokens": 0,
+      "positions": 1556
+    },
+    {
+      "id": "train/intermediate_algebra/221",
+      "sequence_tokens": 1530,
+      "solution_tokens": 1405,
+      "supervised_tokens": 1406,
+      "padding_tokens": 0,
+      "positions": 1530
+    },
+    {
+      "id": "train/counting_and_probability/424",
+      "sequence_tokens": 1446,
+      "solution_tokens": 1205,
+      "supervised_tokens": 1206,
+      "padding_tokens": 0,
+      "positions": 1446
+    },
+    {
+      "id": "train/intermediate_algebra/912",
+      "sequence_tokens": 1401,
+      "solution_tokens": 1270,
+      "supervised_tokens": 1271,
+      "padding_tokens": 0,
+      "positions": 1401
+    },
+    {
+      "id": "train/number_theory/588",
+      "sequence_tokens": 1344,
+      "solution_tokens": 1110,
+      "supervised_tokens": 1111,
+      "padding_tokens": 0,
+      "positions": 1344
+    },
+    {
+      "id": "train/intermediate_algebra/140",
+      "sequence_tokens": 1283,
+      "solution_tokens": 1073,
+      "supervised_tokens": 1074,
+      "padding_tokens": 0,
+      "positions": 1283
+    },
+    {
+      "id": "train/precalculus/528",
+      "sequence_tokens": 1273,
+      "solution_tokens": 1002,
+      "supervised_tokens": 1003,
+      "padding_tokens": 0,
+      "positions": 1273
+    },
+    {
+      "id": "train/precalculus/195",
+      "sequence_tokens": 1264,
+      "solution_tokens": 1210,
+      "supervised_tokens": 1211,
+      "padding_tokens": 0,
+      "positions": 1264
+    }
+  ],
+  "active_case": "accumulation-1",
+  "error": "ImportError: Found an incompatible version of torchao. Found version 0.10.0, but only versions above 0.16.0 are supported"
+}

@@ -1,0 +1,90 @@
+{
+  "round_id": "scaling-1000",
+  "status": "completed",
+  "stop_reason": "round_questions_limit",
+  "training_finished": true,
+  "round": {
+    "steps": 1000,
+    "questions": 1000,
+    "sequence_tokens": 599114,
+    "supervised_tokens": 515177,
+    "padding_tokens": 0,
+    "updated_steps": 1000,
+    "train_seconds": 343.5880948260474,
+    "peak_allocated": 11345744384,
+    "peak_reserved": 15370027008,
+    "loss_token_sum": 476230.50097954273,
+    "mean_loss": 0.9244017123814586,
+    "tokens_per_second": 1743.6983673817945
+  },
+  "global": {
+    "steps": 1000,
+    "questions": 1000,
+    "sequence_tokens": 599114,
+    "supervised_tokens": 515177,
+    "padding_tokens": 0,
+    "updated_steps": 1000,
+    "train_seconds": 343.5880948260474,
+    "peak_allocated": 11345744384,
+    "peak_reserved": 15370027008,
+    "loss_token_sum": 476230.50097954273,
+    "mean_loss": 0.9244017123814586,
+    "tokens_per_second": 1743.6983673817945
+  },
+  "budgets": {
+    "round": {
+      "steps": {
+        "limit": null,
+        "actual": 1000,
+        "remaining": null
+      },
+      "questions": {
+        "limit": 1000,
+        "actual": 1000,
+        "remaining": 0
+      },
+      "sequence_tokens": {
+        "limit": null,
+        "actual": 599114,
+        "remaining": null
+      },
+      "supervised_tokens": {
+        "limit": null,
+        "actual": 515177,
+        "remaining": null
+      }
+    },
+    "global": {
+      "steps": {
+        "limit": null,
+        "actual": 1000,
+        "remaining": null
+      },
+      "questions": {
+        "limit": null,
+        "actual": 1000,
+        "remaining": null
+      },
+      "sequence_tokens": {
+        "limit": null,
+        "actual": 599114,
+        "remaining": null
+      },
+      "supervised_tokens": {
+        "limit": null,
+        "actual": 515177,
+        "remaining": null
+      }
+    }
+  },
+  "checkpoints": [
+    "step-00000010",
+    "step-00000020",
+    "step-00000040",
+    "step-00000100",
+    "step-00000250",
+    "step-00000500",
+    "step-00000750",
+    "step-00001000"
+  ]
+}

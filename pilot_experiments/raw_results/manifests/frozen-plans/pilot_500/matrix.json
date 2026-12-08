@@ -1,0 +1,6 @@
+{
+  "S01": {"lr": 0.0001, "micro_batch_size": 1, "accumulation": 1},
+  "S02": {"lr": 0.0001, "micro_batch_size": 1, "accumulation": 4},
+  "S03": {"lr": 0.0002, "micro_batch_size": 1, "accumulation": 1},
+  "S04": {"lr": 0.0002, "micro_batch_size": 1, "accumulation": 4}
+}

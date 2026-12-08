@@ -1,0 +1,2 @@
+{"event": "start", "from_step": 0, "planned_steps": 1}
+{"event": "step", "step": 1, "question_ids": ["train/intermediate_algebra/837"], "loss": 1.7040479183197021, "gradient_norm": 1.0469502210617065, "gradient_finite": true, "adapter_updated": true, "base_frozen": true, "seconds": 0.8841362567618489, "sequence_tokens": 1556, "supervised_tokens": 1433, "padding_tokens": 0, "tokens_per_second": 1759.909728958355, "peak_allocated": 6631675904, "peak_reserved": 7405043712}

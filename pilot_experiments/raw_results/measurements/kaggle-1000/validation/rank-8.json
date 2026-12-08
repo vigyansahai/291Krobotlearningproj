@@ -1,0 +1,319 @@
+{
+  "status": "passed",
+  "rank": 8,
+  "alpha": 16,
+  "identity": {
+    "legacy_scope": {
+      "runtime": {
+        "device": "Tesla T4",
+        "device_bytes": 15636037632,
+        "device_capability": [
+          7,
+          5
+        ],
+        "runtime": {
+          "system": "Linux",
+          "cuda": "13.0",
+          "cudnn": 92700,
+          "driver": [
+            "580.178.04"
+          ],
+          "native_bf16": false,
+          "matmul_precision": "highest",
+          "tf32_cudnn": true,
+          "grader_versions": {
+            "sympy": "1.14.0",
+            "latex2sympy2-extended": "1.11.0"
+          },
+          "sdpa": {
+            "flash": true,
+            "mem_efficient": true,
+            "math": true,
+            "cudnn": true
+          }
+        },
+        "python": "3.13.16",
+        "model_sha256": {
+          "config.json": "660db3b73d788119c04535e48cf9be5f55bc3100841a718637ae695b442f27dd",
+          "generation_config.json": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2",
+          "model.safetensors": "f47f71177f32bcd101b7573ec9171e6a57f4f4d31148d38e382306f42996874b",
+          "tokenizer_config.json": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101",
+          "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+        }
+      },
+      "packages": {
+        "torch": "2.11.0+cu130",
+        "transformers": "5.20.2",
+        "peft": "0.21.2",
+        "accelerate": "1.15.0",
+        "tokenizers": "0.23.3",
+        "safetensors": "0.8.0",
+        "jinja2": "3.1.6",
+        "math-verify": "0.9.0",
+        "antlr4-python3-runtime": "4.13.2",
+        "pyarrow": "23.0.1"
+      },
+      "sha256": {
+        "student/__init__.py": "046e8582929570672cd8e290cd86169fdd9ebcc51ead5ab69a24edf97f22648c",
+        "student/data.py": "d661fcb0863e021540c113c23a6b2f80fb689f07628a9a102b08981bd6ff07cb",
+        "student/encode.py": "346ae01996f6b4db79d88a3ed2d202646b8697dc8e7ea71ad96e9b491449f473",
+        "student/model.py": "c12bbaf10576e5ea3f26271ba4259af8eb7258f0356a3b33fc051e09f3ffa1c8",
+        "student/train.py": "9f86bc523e556335a780b9d91f6c51bbd4f77fdb02f7386eacbf0b54b05eeae2",
+        "student/rounds.py": "7989ba41943ee849fd9331f78daef5bd6404fe9901756d401db9347d1246001c",
+        "student/controller_backend.py": "2c4ccb749cf6d4a1f7ab2bcfbfc03e917c1100105c7555733f43f5e01a6df418",
+        "student/kaggle_fp16.py": "2b7662e1770d974a9f08a12ab0c6bc60deb8cf3eadcc364e28458e61c40f76a9",
+        "student/templates/qwen3_training.jinja": "1907918feb7afcf18fac8db1a419985b4773ac434e353cfae91b1949dcbf592b",
+        "local_experiments/pilot_500/run.py": "799803b67211550884ae8887ff095461714550511d5ef9fafe1296ddfd7ec510",
+        "student/pilot_reference/e02/E02/config.json": "b852c10973db2cd01cc74a1567a94e90600602d7f264f765ff3c81941d3b4440",
+        "local_experiments/pilot_500/questions.json": "21dc34b73d1f87a6a23479b6eb897a4a13cd782d07df3d6ecc1fb6d506328db0",
+        "local_experiments/pilot_500/matrix.json": "09ea06b27a3a043fd20a3a586956575e221c5aa23257a3b941a7e4e295a36194",
+        "teacher_outputs/principle.jsonl": "2ff51cc0b839161b838aade234a7a949579d24517525e16c9c2073adc7adf8a5"
+      }
+    },
+    "extension_sha256": {
+      "train.py": "fb4a0a52521ad4c8513a143de16d0d05a531b397a6feff79a2ff4c1bce717932",
+      "matrix.json": "c58bc01f675e459b4ad2c08459ac35e93ea9f7c7dccc9a7fb0952b5b4a0e5c23",
+      "questions.json": "88c8c6ec0acb01f880d585635484ee66f5c229e8005dc8cc55f98875e31ae7e8"
+    }
+  },
+  "long_inputs": [
+    {
+      "id": "train/intermediate_algebra/837",
+      "tokens": 1556
+    },
+    {
+      "id": "train/intermediate_algebra/221",
+      "tokens": 1530
+    }
+  ],
+  "mode": "live-gpu",
+  "validation_lr": 0.0002,
+  "restore": {
+    "tensor_exact": {
+      "weights": true,
+      "exp_avg": true,
+      "exp_avg_sq": true
+    },
+    "counters_exact": true,
+    "cuda_rng_exact": true,
+    "scaler_exact": true,
+    "scaler_saved": {
+      "scale": 4096.0,
+      "growth_factor": 2.0,
+      "backoff_factor": 0.5,
+      "growth_interval": 2000,
+      "_growth_tracker": 1
+    }
+  },
+  "continuation": {
+    "steps": [
+      {
+        "event": "step",
+        "step": 1,
+        "round_id": "check",
+        "round_step": 1,
+        "question_ids": [
+          "train/intermediate_algebra/837"
+        ],
+        "strategies": [
+          "principle"
+        ],
+        "loss": 1.701538324356079,
+        "gradient_norm": 1.4488972425460815,
+        "gradient_finite": true,
+        "adapter_updated": true,
+        "base_frozen": true,
+        "learning_rates": [
+          0.0002
+        ],
+        "seconds": 1.5768181620005635,
+        "sequence_tokens": 1556,
+        "supervised_tokens": 1433,
+        "padding_tokens": 0,
+        "tokens_per_second": 986.7973603410613,
+        "peak_allocated": 11324911104,
+        "peak_reserved": 12148801536,
+        "round": {
+          "steps": 1,
+          "questions": 1,
+          "sequence_tokens": 1556,
+          "supervised_tokens": 1433,
+          "padding_tokens": 0,
+          "updated_steps": 1,
+          "train_seconds": 1.5768181620005635,
+          "peak_allocated": 11324911104,
+          "peak_reserved": 12148801536,
+          "loss_token_sum": 2438.3044188022614
+        },
+        "global": {
+          "steps": 1,
+          "questions": 1,
+          "sequence_tokens": 1556,
+          "supervised_tokens": 1433,
+          "padding_tokens": 0,
+          "updated_steps": 1,
+          "train_seconds": 1.5768181620005635,
+          "peak_allocated": 11324911104,
+          "peak_reserved": 12148801536,
+          "loss_token_sum": 2438.3044188022614
+        },
+        "checkpoint_triggers": [
+          {
+            "type": "threshold",
+            "scope": "global",
+            "metric": "steps",
+            "target": 1,
+            "actual": 1,
+            "overshoot": 0
+          }
+        ]
+      },
+      {
+        "event": "step",
+        "step": 2,
+        "round_id": "check",
+        "round_step": 2,
+        "question_ids": [
+          "train/intermediate_algebra/221"
+        ],
+        "strategies": [
+          "principle"
+        ],
+        "loss": 1.536464810371399,
+        "gradient_norm": 1.2714895009994507,
+        "gradient_finite": true,
+        "adapter_updated": true,
+        "base_frozen": true,
+        "learning_rates": [
+          0.0002
+        ],
+        "seconds": 1.0449292819994298,
+        "sequence_tokens": 1530,
+        "supervised_tokens": 1406,
+        "padding_tokens": 0,
+        "tokens_per_second": 1464.2139198859534,
+        "peak_allocated": 11104525824,
+        "peak_reserved": 11968446464,
+        "round": {
+          "steps": 2,
+          "questions": 2,
+          "sequence_tokens": 3086,
+          "supervised_tokens": 2839,
+          "padding_tokens": 0,
+          "updated_steps": 2,
+          "train_seconds": 2.6217474439999933,
+          "peak_allocated": 11324911104,
+          "peak_reserved": 12148801536,
+          "loss_token_sum": 4598.573942184448
+        },
+        "global": {
+          "steps": 2,
+          "questions": 2,
+          "sequence_tokens": 3086,
+          "supervised_tokens": 2839,
+          "padding_tokens": 0,
+          "updated_steps": 2,
+          "train_seconds": 2.6217474439999933,
+          "peak_allocated": 11324911104,
+          "peak_reserved": 12148801536,
+          "loss_token_sum": 4598.573942184448
+        },
+        "checkpoint_triggers": [
+          {
+            "type": "round_end",
+            "reason": "data_exhausted"
+          },
+          {
+            "type": "training_end",
+            "reason": "data_exhausted"
+          }
+        ]
+      }
+    ],
+    "live_last_step": {
+      "event": "step",
+      "step": 2,
+      "round_id": "check",
+      "round_step": 2,
+      "question_ids": [
+        "train/intermediate_algebra/221"
+      ],
+      "strategies": [
+        "principle"
+      ],
+      "loss": 1.536464810371399,
+      "gradient_norm": 1.2714895009994507,
+      "gradient_finite": true,
+      "adapter_updated": true,
+      "base_frozen": true,
+      "learning_rates": [
+        0.0002
+      ],
+      "seconds": 1.0458453840001312,
+      "sequence_tokens": 1530,
+      "supervised_tokens": 1406,
+      "padding_tokens": 0,
+      "tokens_per_second": 1462.9313504717902,
+      "peak_allocated": 11093757952,
+      "peak_reserved": 12148801536,
+      "round": {
+        "steps": 2,
+        "questions": 2,
+        "sequence_tokens": 3086,
+        "supervised_tokens": 2839,
+        "padding_tokens": 0,
+        "updated_steps": 2,
+        "train_seconds": 2.6226635460006946,
+        "peak_allocated": 11324911104,
+        "peak_reserved": 12148801536,
+        "loss_token_sum": 4598.573942184448
+      },
+      "global": {
+        "steps": 2,
+        "questions": 2,
+        "sequence_tokens": 3086,
+        "supervised_tokens": 2839,
+        "padding_tokens": 0,
+        "updated_steps": 2,
+        "train_seconds": 2.6226635460006946,
+        "peak_allocated": 11324911104,
+        "peak_reserved": 12148801536,
+        "loss_token_sum": 4598.573942184448
+      },
+      "checkpoint_triggers": [
+        {
+          "type": "round_end",
+          "reason": "data_exhausted"
+        },
+        {
+          "type": "training_end",
+          "reason": "data_exhausted"
+        }
+      ]
+    },
+    "max_abs_tensor_difference": {
+      "weights": 0.0,
+      "exp_avg": 0.0,
+      "exp_avg_sq": 0.0,
+      "gradients": 0.0
+    },
+    "tensor_atol": 2e-06,
+    "loss_abs_difference": 0.0,
+    "loss_atol": 0.0003,
+    "scaler_initial": {
+      "scale": 4096,
+      "growth_factor": 2.0,
+      "backoff_factor": 0.5,
+      "growth_interval": 2000,
+      "_growth_tracker": 0
+    },
+    "scaler_final": {
+      "scale": 4096.0,
+      "growth_factor": 2.0,
+      "backoff_factor": 0.5,
+      "growth_interval": 2000,
+      "_growth_tracker": 2
+    },
+    "scaler_exact": true
+  }
+}

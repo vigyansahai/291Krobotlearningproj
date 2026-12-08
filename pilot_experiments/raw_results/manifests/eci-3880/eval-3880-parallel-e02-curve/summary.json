@@ -1,0 +1,38 @@
+{
+  "E02-step-0010": {
+    "status": "completed",
+    "completed": 64,
+    "planned": 64,
+    "correct": 10,
+    "truncated": 5,
+    "generated_tokens": 80653,
+    "generation_seconds": 2481.995311871171,
+    "tokens_per_second": 32.49522656801309,
+    "peak_allocated_bytes": 2264603136,
+    "peak_reserved_bytes": 3212836864
+  },
+  "E02-step-0020": {
+    "status": "completed",
+    "completed": 64,
+    "planned": 64,
+    "correct": 7,
+    "truncated": 19,
+    "generated_tokens": 125840,
+    "generation_seconds": 4710.449410805479,
+    "tokens_per_second": 26.715073027072712,
+    "peak_allocated_bytes": 2275593728,
+    "peak_reserved_bytes": 3248488448
+  },
+  "E02-step-0050": {
+    "status": "completed",
+    "completed": 64,
+    "planned": 64,
+    "correct": 3,
+    "truncated": 5,
+    "generated_tokens": 60417,
+    "generation_seconds": 2057.3914371253923,
+    "tokens_per_second": 29.36582650718875,
+    "peak_allocated_bytes": 2258452992,
+    "peak_reserved_bytes": 3219128320
+  }
+}

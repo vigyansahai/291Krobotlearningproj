@@ -1,0 +1,14 @@
+{
+  "step": 1,
+  "data_position": 1,
+  "train_seconds": 0.8841362567618489,
+  "sequence_tokens": 1556,
+  "supervised_tokens": 1433,
+  "padding_tokens": 0,
+  "peak_allocated": 6631675904,
+  "peak_reserved": 7405043712,
+  "updated_steps": 1,
+  "status": "completed",
+  "checkpoint": "step-0001",
+  "tokens_per_second": 1759.909728958355
+}

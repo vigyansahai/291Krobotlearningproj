@@ -1,0 +1,87 @@
+{
+  "round_id": "pilot-500",
+  "status": "completed",
+  "stop_reason": "round_questions_limit",
+  "training_finished": true,
+  "round": {
+    "steps": 125,
+    "questions": 500,
+    "sequence_tokens": 306948,
+    "supervised_tokens": 263442,
+    "padding_tokens": 0,
+    "updated_steps": 125,
+    "train_seconds": 164.3409084,
+    "peak_allocated": 11339267584,
+    "peak_reserved": 15380512768,
+    "loss_token_sum": 263923.54856956005,
+    "mean_loss": 1.001827911151449,
+    "tokens_per_second": 1867.7516328003942
+  },
+  "global": {
+    "steps": 125,
+    "questions": 500,
+    "sequence_tokens": 306948,
+    "supervised_tokens": 263442,
+    "padding_tokens": 0,
+    "updated_steps": 125,
+    "train_seconds": 164.3409084,
+    "peak_allocated": 11339267584,
+    "peak_reserved": 15380512768,
+    "loss_token_sum": 263923.54856956005,
+    "mean_loss": 1.001827911151449,
+    "tokens_per_second": 1867.7516328003942
+  },
+  "budgets": {
+    "round": {
+      "steps": {
+        "limit": null,
+        "actual": 125,
+        "remaining": null
+      },
+      "questions": {
+        "limit": 500,
+        "actual": 500,
+        "remaining": 0
+      },
+      "sequence_tokens": {
+        "limit": null,
+        "actual": 306948,
+        "remaining": null
+      },
+      "supervised_tokens": {
+        "limit": null,
+        "actual": 263442,
+        "remaining": null
+      }
+    },
+    "global": {
+      "steps": {
+        "limit": null,
+        "actual": 125,
+        "remaining": null
+      },
+      "questions": {
+        "limit": null,
+        "actual": 500,
+        "remaining": null
+      },
+      "sequence_tokens": {
+        "limit": null,
+        "actual": 306948,
+        "remaining": null
+      },
+      "supervised_tokens": {
+        "limit": null,
+        "actual": 263442,
+        "remaining": null
+      }
+    }
+  },
+  "checkpoints": [
+    "step-00000010",
+    "step-00000020",
+    "step-00000025",
+    "step-00000063",
+    "step-00000125"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "state": "E04-step-0100",
+  "adapter_sha256": {
+    "student_adapter.json": "ace5a59506019bd3fcff1c56f1d214195e9cc939f0f4dccb6fb2b310bfc0c678",
+    "adapter_config.json": "e89b54ac70f01a9e7bdcaba8ea308c41b17f0842abad57a2eb587d5959cd1736",
+    "adapter_model.safetensors": "923796314b856d516f507389fcdcde67b409c9786e45c9f6bc98362a2ead2879"
+  }
+}

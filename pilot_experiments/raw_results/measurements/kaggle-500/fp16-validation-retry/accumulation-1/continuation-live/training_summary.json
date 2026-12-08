@@ -1,0 +1,83 @@
+{
+  "round_id": "check",
+  "status": "completed",
+  "stop_reason": "data_exhausted",
+  "training_finished": true,
+  "round": {
+    "steps": 2,
+    "questions": 2,
+    "sequence_tokens": 779,
+    "supervised_tokens": 665,
+    "padding_tokens": 0,
+    "updated_steps": 2,
+    "train_seconds": 1.2797190509995744,
+    "peak_allocated": 3935159296,
+    "peak_reserved": 4320133120,
+    "loss_token_sum": 1106.139428138733,
+    "mean_loss": 1.6633675611108765,
+    "tokens_per_second": 608.7273604245648
+  },
+  "global": {
+    "steps": 2,
+    "questions": 2,
+    "sequence_tokens": 779,
+    "supervised_tokens": 665,
+    "padding_tokens": 0,
+    "updated_steps": 2,
+    "train_seconds": 1.2797190509995744,
+    "peak_allocated": 3935159296,
+    "peak_reserved": 4320133120,
+    "loss_token_sum": 1106.139428138733,
+    "mean_loss": 1.6633675611108765,
+    "tokens_per_second": 608.7273604245648
+  },
+  "budgets": {
+    "round": {
+      "steps": {
+        "limit": null,
+        "actual": 2,
+        "remaining": null
+      },
+      "questions": {
+        "limit": null,
+        "actual": 2,
+        "remaining": null
+      },
+      "sequence_tokens": {
+        "limit": null,
+        "actual": 779,
+        "remaining": null
+      },
+      "supervised_tokens": {
+        "limit": null,
+        "actual": 665,
+        "remaining": null
+      }
+    },
+    "global": {
+      "steps": {
+        "limit": null,
+        "actual": 2,
+        "remaining": null
+      },
+      "questions": {
+        "limit": null,
+        "actual": 2,
+        "remaining": null
+      },
+      "sequence_tokens": {
+        "limit": null,
+        "actual": 779,
+        "remaining": null
+      },
+      "supervised_tokens": {
+        "limit": null,
+        "actual": 665,
+        "remaining": null
+      }
+    }
+  },
+  "checkpoints": [
+    "step-00000002"
+  ]
+}

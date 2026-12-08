@@ -1,0 +1,8 @@
+{
+  "state": "S01-q500",
+  "adapter_sha256": {
+    "student_adapter.json": "0253cbb8508c3737a412457624b34930d0cca5bde601a4436967be97a41a63fc",
+    "adapter_config.json": "c97f3853aeaf4bf135f4c41400c08f461c39769ee9cfdf1765b69845846d77b0",
+    "adapter_model.safetensors": "8e5038b2e50ef4601a4a569ccbb5fcbe50ec44d32f38daa8272746c7f9fae28f"
+  }
+}

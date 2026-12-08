@@ -1,0 +1,2 @@
+{"event": "start", "from_step": 0, "planned_steps": 1}
+{"event": "step", "step": 1, "question_ids": ["train/number_theory/612"], "loss": 1.5453182458877563, "gradient_norm": 0.9185621738433838, "gradient_finite": true, "adapter_updated": true, "base_frozen": true, "seconds": 0.8608357505872846, "sequence_tokens": 1534, "supervised_tokens": 1288, "padding_tokens": 0, "tokens_per_second": 1781.989187778813, "peak_allocated": 6559099392, "peak_reserved": 7249854464}

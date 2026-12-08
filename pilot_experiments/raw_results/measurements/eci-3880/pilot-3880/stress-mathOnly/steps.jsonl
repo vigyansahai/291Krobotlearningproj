@@ -1,0 +1,2 @@
+{"event": "start", "from_step": 0, "planned_steps": 1}
+{"event": "step", "step": 1, "question_ids": ["train/precalculus/134"], "loss": 1.3601298332214355, "gradient_norm": 0.8528768420219421, "gradient_finite": true, "adapter_updated": true, "base_frozen": true, "seconds": 1.0609803618863225, "sequence_tokens": 2111, "supervised_tokens": 2040, "padding_tokens": 0, "tokens_per_second": 1989.6692491525876, "peak_allocated": 8568638464, "peak_reserved": 9774825472}

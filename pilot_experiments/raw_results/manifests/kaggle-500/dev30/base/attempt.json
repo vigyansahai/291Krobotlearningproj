@@ -1,0 +1,20 @@
+{
+  "batch_size": 2,
+  "device": "cuda:0",
+  "wall_seconds": 975.2209529879997,
+  "new_questions": 30,
+  "questions_per_second": 0.030762259473694015,
+  "states": {
+    "base": {
+      "previously_completed": 0,
+      "tokenizer_load_seconds": 8.583113300999685,
+      "model_load_seconds": 2.4113277710002876,
+      "load_peak_allocated_bytes": 1659389440,
+      "load_peak_reserved_bytes": 1667235840,
+      "status": "completed",
+      "wall_seconds": 967.9494597870003,
+      "new_questions": 30,
+      "questions_per_second": 0.030993353730061048
+    }
+  }
+}

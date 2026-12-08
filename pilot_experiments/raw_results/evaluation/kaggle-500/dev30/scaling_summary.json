@@ -1,0 +1,1160 @@
+{
+  "evaluated_states": 5,
+  "dev_responses": 150,
+  "evaluation": {
+    "base": {
+      "status": "completed",
+      "completed": 30,
+      "planned": 30,
+      "correct": 5,
+      "truncated": 0,
+      "generated_tokens": 33893,
+      "generation_seconds": 955.9616541409996,
+      "tokens_per_second": 35.45435097023353,
+      "generation_questions_per_second": 0.03138201189351801,
+      "accuracy": 0.16666666666666666,
+      "peak_allocated_bytes": 2182008320,
+      "peak_reserved_bytes": 2745171968,
+      "decode_slots": 44338,
+      "decode_slots_per_second": 46.38052144449338,
+      "input_seconds": 0.06301289300017743,
+      "postprocess_seconds": 0.729609523000363,
+      "max_generated_tokens": 3838,
+      "attempt_answer_write_seconds": 0.12528403900023477
+    },
+    "S01-q500": {
+      "status": "completed",
+      "completed": 30,
+      "planned": 30,
+      "correct": 3,
+      "truncated": 0,
+      "generated_tokens": 17408,
+      "generation_seconds": 597.516549099998,
+      "tokens_per_second": 29.133921104311817,
+      "generation_questions_per_second": 0.0502078144031109,
+      "accuracy": 0.1,
+      "peak_allocated_bytes": 1623735808,
+      "peak_reserved_bytes": 1843396608,
+      "decode_slots": 22568,
+      "decode_slots_per_second": 37.76966518164689,
+      "input_seconds": 0.06280355400122062,
+      "postprocess_seconds": 0.964991575001477,
+      "max_generated_tokens": 1609,
+      "attempt_answer_write_seconds": 0.10246654999809834
+    },
+    "S02-q500": {
+      "status": "completed",
+      "completed": 30,
+      "planned": 30,
+      "correct": 2,
+      "truncated": 0,
+      "generated_tokens": 19568,
+      "generation_seconds": 615.008225472,
+      "tokens_per_second": 31.817460628241445,
+      "generation_questions_per_second": 0.048779835386715216,
+      "accuracy": 0.06666666666666667,
+      "peak_allocated_bytes": 1552737280,
+      "peak_reserved_bytes": 1755316224,
+      "decode_slots": 23326,
+      "decode_slots_per_second": 37.92794800768397,
+      "input_seconds": 0.059282235000409855,
+      "postprocess_seconds": 0.7605135959988729,
+      "max_generated_tokens": 1220,
+      "attempt_answer_write_seconds": 0.1042919009992147
+    },
+    "S03-q500": {
+      "status": "completed",
+      "completed": 30,
+      "planned": 30,
+      "correct": 4,
+      "truncated": 0,
+      "generated_tokens": 19999,
+      "generation_seconds": 622.9793686229996,
+      "tokens_per_second": 32.102186697136894,
+      "generation_questions_per_second": 0.04815568783009685,
+      "accuracy": 0.13333333333333333,
+      "peak_allocated_bytes": 1614138368,
+      "peak_reserved_bytes": 1843396608,
+      "decode_slots": 24706,
+      "decode_slots_per_second": 39.657814117679095,
+      "input_seconds": 0.057401535000281,
+      "postprocess_seconds": 0.6564533530017798,
+      "max_generated_tokens": 1553,
+      "attempt_answer_write_seconds": 0.1005634809989715
+    },
+    "S04-q500": {
+      "status": "completed",
+      "completed": 30,
+      "planned": 30,
+      "correct": 1,
+      "truncated": 2,
+      "generated_tokens": 24405,
+      "generation_seconds": 932.8729664320008,
+      "tokens_per_second": 26.161118263875572,
+      "generation_questions_per_second": 0.03215871943930618,
+      "accuracy": 0.03333333333333333,
+      "peak_allocated_bytes": 2257417216,
+      "peak_reserved_bytes": 3028287488,
+      "decode_slots": 35366,
+      "decode_slots_per_second": 37.9108423896834,
+      "input_seconds": 0.059657022999999754,
+      "postprocess_seconds": 0.7363830430003873,
+      "max_generated_tokens": 4096,
+      "attempt_answer_write_seconds": 0.10524371300107305
+    }
+  },
+  "training": {
+    "S01": {
+      "summary": {
+        "round_id": "pilot-500",
+        "status": "completed",
+        "stop_reason": "round_questions_limit",
+        "training_finished": true,
+        "round": {
+          "steps": 500,
+          "questions": 500,
+          "sequence_tokens": 306948,
+          "supervised_tokens": 263442,
+          "padding_tokens": 0,
+          "updated_steps": 500,
+          "train_seconds": 175.53797973999372,
+          "peak_allocated": 11336972800,
+          "peak_reserved": 15376318464,
+          "loss_token_sum": 251527.486325711,
+          "mean_loss": 0.9547736743788424,
+          "tokens_per_second": 1748.613037786184
+        },
+        "global": {
+          "steps": 500,
+          "questions": 500,
+          "sequence_tokens": 306948,
+          "supervised_tokens": 263442,
+          "padding_tokens": 0,
+          "updated_steps": 500,
+          "train_seconds": 175.53797973999372,
+          "peak_allocated": 11336972800,
+          "peak_reserved": 15376318464,
+          "loss_token_sum": 251527.486325711,
+          "mean_loss": 0.9547736743788424,
+          "tokens_per_second": 1748.613037786184
+        },
+        "budgets": {
+          "round": {
+            "steps": {
+              "limit": null,
+              "actual": 500,
+              "remaining": null
+            },
+            "questions": {
+              "limit": 500,
+              "actual": 500,
+              "remaining": 0
+            },
+            "sequence_tokens": {
+              "limit": null,
+              "actual": 306948,
+              "remaining": null
+            },
+            "supervised_tokens": {
+              "limit": null,
+              "actual": 263442,
+              "remaining": null
+            }
+          },
+          "global": {
+            "steps": {
+              "limit": null,
+              "actual": 500,
+              "remaining": null
+            },
+            "questions": {
+              "limit": null,
+              "actual": 500,
+              "remaining": null
+            },
+            "sequence_tokens": {
+              "limit": null,
+              "actual": 306948,
+              "remaining": null
+            },
+            "supervised_tokens": {
+              "limit": null,
+              "actual": 263442,
+              "remaining": null
+            }
+          }
+        },
+        "checkpoints": [
+          "step-00000010",
+          "step-00000020",
+          "step-00000040",
+          "step-00000100",
+          "step-00000250",
+          "step-00000500"
+        ]
+      },
+      "checkpoints": {
+        "step-00000010": {
+          "progress": {
+            "loss_token_sum": 7810.017393708229,
+            "padding_tokens": 0,
+            "peak_allocated": 7108850176,
+            "peak_reserved": 9072279552,
+            "questions": 10,
+            "sequence_tokens": 5674,
+            "steps": 10,
+            "supervised_tokens": 4894,
+            "train_seconds": 3.6551184049990297,
+            "updated_steps": 10
+          },
+          "triggers": [
+            {
+              "type": "threshold",
+              "scope": "global",
+              "metric": "steps",
+              "target": 10,
+              "actual": 10,
+              "overshoot": 0
+            }
+          ]
+        },
+        "step-00000020": {
+          "progress": {
+            "loss_token_sum": 14187.274158656597,
+            "padding_tokens": 0,
+            "peak_allocated": 7108850176,
+            "peak_reserved": 9072279552,
+            "questions": 20,
+            "sequence_tokens": 11276,
+            "steps": 20,
+            "supervised_tokens": 9696,
+            "train_seconds": 6.755313547998412,
+            "updated_steps": 20
+          },
+          "triggers": [
+            {
+              "type": "threshold",
+              "scope": "global",
+              "metric": "steps",
+              "target": 20,
+              "actual": 20,
+              "overshoot": 0
+            }
+          ]
+        },
+        "step-00000040": {
+          "progress": {
+            "loss_token_sum": 24164.06821936369,
+            "padding_tokens": 0,
+            "peak_allocated": 7108850176,
+            "peak_reserved": 9128902656,
+            "questions": 40,
+            "sequence_tokens": 21359,
+            "steps": 40,
+            "supervised_tokens": 18334,
+            "train_seconds": 12.210253759998977,
+            "updated_steps": 40
+          },
+          "triggers": [
+            {
+              "type": "threshold",
+              "scope": "global",
+              "metric": "questions",
+              "target": 40,
+              "actual": 40,
+              "overshoot": 0
+            }
+          ]
+        },
+        "step-00000100": {
+          "progress": {
+            "loss_token_sum": 56239.13018202782,
+            "padding_tokens": 0,
+            "peak_allocated": 11096707072,
+            "peak_reserved": 12538871808,
+            "questions": 100,
+            "sequence_tokens": 57516,
+            "steps": 100,
+            "supervised_tokens": 48143,
+            "train_seconds": 32.908924884997305,
+            "updated_steps": 100
+          },
+          "triggers": [
+            {
+              "type": "threshold",
+              "scope": "global",
+              "metric": "questions",
+              "target": 100,
+              "actual": 100,
+              "overshoot": 0
+            }
+          ]
+        },
+        "step-00000250": {
+          "progress": {
+            "loss_token_sum": 129668.36477580667,
+            "padding_tokens": 0,
+            "peak_allocated": 11336972800,
+            "peak_reserved": 15376318464,
+            "questions": 250,
+            "sequence_tokens": 149289,
+            "steps": 250,
+            "supervised_tokens": 126308,
+            "train_seconds": 85.70993673699377,
+            "updated_steps": 250
+          },
+          "triggers": [
+            {
+              "type": "threshold",
+              "scope": "global",
+              "metric": "questions",
+              "target": 250,
+              "actual": 250,
+              "overshoot": 0
+            }
+          ]
+        },
+        "step-00000500": {
+          "progress": {
+            "loss_token_sum": 251527.486325711,
+            "padding_tokens": 0,
+            "peak_allocated": 11336972800,
+            "peak_reserved": 15376318464,
+            "questions": 500,
+            "sequence_tokens": 306948,
+            "steps": 500,
+            "supervised_tokens": 263442,
+            "train_seconds": 175.53797973999372,
+            "updated_steps": 500
+          },
+          "triggers": [
+            {
+              "type": "threshold",
+              "scope": "global",
+              "metric": "questions",
+              "target": 500,
+              "actual": 500,
+              "overshoot": 0
+            },
+            {
+              "type": "round_end",
+              "reason": "round_questions_limit"
+            },
+            {
+              "type": "training_end",
+              "reason": "round_questions_limit"
+            }
+          ]
+        }
+      }
+    },
+    "S02": {
+      "summary": {
+        "round_id": "pilot-500",
+        "status": "completed",
+        "stop_reason": "round_questions_limit",
+        "training_finished": true,
+        "round": {
+          "steps": 125,
+          "questions": 500,
+          "sequence_tokens": 306948,
+          "supervised_tokens": 263442,
+          "padding_tokens": 0,
+          "updated_steps": 125,
+          "train_seconds": 165.35187653700314,
+          "peak_allocated": 11339824640,
+          "peak_reserved": 15380512768,
+          "loss_token_sum": 285119.101465106,
+          "mean_loss": 1.0822841515973383,
+          "tokens_per_second": 1856.3321229155201
+        },
+        "global": {
+          "steps": 125,
+          "questions": 500,
+          "sequence_tokens": 306948,
+          "supervised_tokens": 263442,
+          "padding_tokens": 0,
+          "updated_steps": 125,
+          "train_seconds": 165.35187653700314,
+          "peak_allocated": 11339824640,
+          "peak_reserved": 15380512768,
+          "loss_token_sum": 285119.101465106,
+          "mean_loss": 1.0822841515973383,
+          "tokens_per_second": 1856.3321229155201
+        },
+        "budgets": {
+          "round": {
+            "steps": {
+              "limit": null,
+              "actual": 125,
+              "remaining": null
+            },
+            "questions": {
+              "limit": 500,
+              "actual": 500,
+              "remaining": 0
+            },
+            "sequence_tokens": {
+              "limit": null,
+              "actual": 306948,
+              "remaining": null
+            },
+            "supervised_tokens": {
+              "limit": null,
+              "actual": 263442,
+              "remaining": null
+            }
+          },
+          "global": {
+            "steps": {
+              "limit": null,
+              "actual": 125,
+              "remaining": null
+            },
+            "questions": {
+              "limit": null,
+              "actual": 500,
+              "remaining": null
+            },
+            "sequence_tokens": {
+              "limit": null,
+              "actual": 306948,
+              "remaining": null
+            },
+            "supervised_tokens": {
+              "limit": null,
+              "actual": 263442,
+              "remaining": null
+            }
+          }
+        },
+        "checkpoints": [
+          "step-00000010",
+          "step-00000020",
+          "step-00000025",
+          "step-00000063",
+          "step-00000125"
+        ]
+      },
+      "checkpoints": {
+        "step-00000010": {
+          "progress": {
+            "loss_token_sum": 27702.026820778847,
+            "padding_tokens": 0,
+            "peak_allocated": 7111955456,
+            "peak_reserved": 9133096960,
+            "questions": 40,
+            "sequence_tokens": 21359,
+            "steps": 10,
+            "supervised_tokens": 18334,
+            "train_seconds": 11.180667547000212,
+            "updated_steps": 10
+          },
+          "triggers": [
+            {
+              "type": "threshold",
+              "scope": "global",
+              "metric": "steps",
+              "target": 10,
+              "actual": 10,
+              "overshoot": 0
+            },
+            {
+              "type": "threshold",
+              "scope": "global",
+              "metric": "questions",
+              "target": 40,
+              "actual": 40,
+              "overshoot": 0
+            }
+          ]
+        },
+        "step-00000020": {
+          "progress": {
+            "loss_token_sum": 53720.91946589947,
+            "padding_tokens": 0,
+            "peak_allocated": 7111955456,
+            "peak_reserved": 9133096960,
+            "questions": 80,
+            "sequence_tokens": 44713,
+            "steps": 20,
+            "supervised_tokens": 37276,
+            "train_seconds": 22.55483033700102,
+            "updated_steps": 20
+          },
+          "triggers": [
+            {
+              "type": "threshold",
+              "scope": "global",
+              "metric": "steps",
+              "target": 20,
+              "actual": 20,
+              "overshoot": 0
+            }
+          ]
+        },
+        "step-00000025": {
+          "progress": {
+            "loss_token_sum": 67386.6240530014,
+            "padding_tokens": 0,
+            "peak_allocated": 11097869824,
+            "peak_reserved": 12543066112,
+            "questions": 100,
+            "sequence_tokens": 57516,
+            "steps": 25,
+            "supervised_tokens": 48143,
+            "train_seconds": 29.07588323400114,
+            "updated_steps": 25
+          },
+          "triggers": [
+            {
+              "type": "threshold",
+              "scope": "global",
+              "metric": "questions",
+              "target": 100,
+              "actual": 100,
+              "overshoot": 0
+            }
+          ]
+        },
+        "step-00000063": {
+          "progress": {
+            "loss_token_sum": 154303.48735022545,
+            "padding_tokens": 0,
+            "peak_allocated": 11339824640,
+            "peak_reserved": 15380512768,
+            "questions": 252,
+            "sequence_tokens": 151040,
+            "steps": 63,
+            "supervised_tokens": 127717,
+            "train_seconds": 78.08929727800114,
+            "updated_steps": 63
+          },
+          "triggers": [
+            {
+              "type": "threshold",
+              "scope": "global",
+              "metric": "questions",
+              "target": 250,
+              "actual": 252,
+              "overshoot": 2
+            }
+          ]
+        },
+        "step-00000125": {
+          "progress": {
+            "loss_token_sum": 285119.101465106,
+            "padding_tokens": 0,
+            "peak_allocated": 11339824640,
+            "peak_reserved": 15380512768,
+            "questions": 500,
+            "sequence_tokens": 306948,
+            "steps": 125,
+            "supervised_tokens": 263442,
+            "train_seconds": 165.35187653700314,
+            "updated_steps": 125
+          },
+          "triggers": [
+            {
+              "type": "threshold",
+              "scope": "global",
+              "metric": "questions",
+              "target": 500,
+              "actual": 500,
+              "overshoot": 0
+            },
+            {
+              "type": "round_end",
+              "reason": "round_questions_limit"
+            },
+            {
+              "type": "training_end",
+              "reason": "round_questions_limit"
+            }
+          ]
+        }
+      }
+    },
+    "S03": {
+      "summary": {
+        "round_id": "pilot-500",
+        "status": "completed",
+        "stop_reason": "round_questions_limit",
+        "training_finished": true,
+        "round": {
+          "steps": 500,
+          "questions": 500,
+          "sequence_tokens": 306948,
+          "supervised_tokens": 263442,
+          "padding_tokens": 0,
+          "updated_steps": 500,
+          "train_seconds": 176.48052654500498,
+          "peak_allocated": 11336972800,
+          "peak_reserved": 15376318464,
+          "loss_token_sum": 241713.76557800174,
+          "mean_loss": 0.9175217527121785,
+          "tokens_per_second": 1739.274049149689
+        },
+        "global": {
+          "steps": 500,
+          "questions": 500,
+          "sequence_tokens": 306948,
+          "supervised_tokens": 263442,
+          "padding_tokens": 0,
+          "updated_steps": 500,
+          "train_seconds": 176.48052654500498,
+          "peak_allocated": 11336972800,
+          "peak_reserved": 15376318464,
+          "loss_token_sum": 241713.76557800174,
+          "mean_loss": 0.9175217527121785,
+          "tokens_per_second": 1739.274049149689
+        },
+        "budgets": {
+          "round": {
+            "steps": {
+              "limit": null,
+              "actual": 500,
+              "remaining": null
+            },
+            "questions": {
+              "limit": 500,
+              "actual": 500,
+              "remaining": 0
+            },
+            "sequence_tokens": {
+              "limit": null,
+              "actual": 306948,
+              "remaining": null
+            },
+            "supervised_tokens": {
+              "limit": null,
+              "actual": 263442,
+              "remaining": null
+            }
+          },
+          "global": {
+            "steps": {
+              "limit": null,
+              "actual": 500,
+              "remaining": null
+            },
+            "questions": {
+              "limit": null,
+              "actual": 500,
+              "remaining": null
+            },
+            "sequence_tokens": {
+              "limit": null,
+              "actual": 306948,
+              "remaining": null
+            },
+            "supervised_tokens": {
+              "limit": null,
+              "actual": 263442,
+              "remaining": null
+            }
+          }
+        },
+        "checkpoints": [
+          "step-00000010",
+          "step-00000020",
+          "step-00000040",
+          "step-00000100",
+          "step-00000250",
+          "step-00000500"
+        ]
+      },
+      "checkpoints": {
+        "step-00000010": {
+          "progress": {
+            "loss_token_sum": 7436.673945784569,
+            "padding_tokens": 0,
+            "peak_allocated": 7108850176,
+            "peak_reserved": 9072279552,
+            "questions": 10,
+            "sequence_tokens": 5674,
+            "steps": 10,
+            "supervised_tokens": 4894,
+            "train_seconds": 3.6985103040001377,
+            "updated_steps": 10
+          },
+          "triggers": [
+            {
+              "type": "threshold",
+              "scope": "global",
+              "metric": "steps",
+              "target": 10,
+              "actual": 10,
+              "overshoot": 0
+            }
+          ]
+        },
+        "step-00000020": {
+          "progress": {
+            "loss_token_sum": 13050.282046675682,
+            "padding_tokens": 0,
+            "peak_allocated": 7108850176,
+            "peak_reserved": 9072279552,
+            "questions": 20,
+            "sequence_tokens": 11276,
+            "steps": 20,
+            "supervised_tokens": 9696,
+            "train_seconds": 6.8296996050003145,
+            "updated_steps": 20
+          },
+          "triggers": [
+            {
+              "type": "threshold",
+              "scope": "global",
+              "metric": "steps",
+              "target": 20,
+              "actual": 20,
+              "overshoot": 0
+            }
+          ]
+        },
+        "step-00000040": {
+          "progress": {
+            "loss_token_sum": 22005.324817955494,
+            "padding_tokens": 0,
+            "peak_allocated": 7108850176,
+            "peak_reserved": 9128902656,
+            "questions": 40,
+            "sequence_tokens": 21359,
+            "steps": 40,
+            "supervised_tokens": 18334,
+            "train_seconds": 12.343398096999863,
+            "updated_steps": 40
+          },
+          "triggers": [
+            {
+              "type": "threshold",
+              "scope": "global",
+              "metric": "questions",
+              "target": 40,
+              "actual": 40,
+              "overshoot": 0
+            }
+          ]
+        },
+        "step-00000100": {
+          "progress": {
+            "loss_token_sum": 51820.905783593655,
+            "padding_tokens": 0,
+            "peak_allocated": 11096707072,
+            "peak_reserved": 12538871808,
+            "questions": 100,
+            "sequence_tokens": 57516,
+            "steps": 100,
+            "supervised_tokens": 48143,
+            "train_seconds": 32.92233891800288,
+            "updated_steps": 100
+          },
+          "triggers": [
+            {
+              "type": "threshold",
+              "scope": "global",
+              "metric": "questions",
+              "target": 100,
+              "actual": 100,
+              "overshoot": 0
+            }
+          ]
+        },
+        "step-00000250": {
+          "progress": {
+            "loss_token_sum": 122495.09519839287,
+            "padding_tokens": 0,
+            "peak_allocated": 11336972800,
+            "peak_reserved": 15376318464,
+            "questions": 250,
+            "sequence_tokens": 149289,
+            "steps": 250,
+            "supervised_tokens": 126308,
+            "train_seconds": 85.69413106100455,
+            "updated_steps": 250
+          },
+          "triggers": [
+            {
+              "type": "threshold",
+              "scope": "global",
+              "metric": "questions",
+              "target": 250,
+              "actual": 250,
+              "overshoot": 0
+            }
+          ]
+        },
+        "step-00000500": {
+          "progress": {
+            "loss_token_sum": 241713.76557800174,
+            "padding_tokens": 0,
+            "peak_allocated": 11336972800,
+            "peak_reserved": 15376318464,
+            "questions": 500,
+            "sequence_tokens": 306948,
+            "steps": 500,
+            "supervised_tokens": 263442,
+            "train_seconds": 176.48052654500498,
+            "updated_steps": 500
+          },
+          "triggers": [
+            {
+              "type": "threshold",
+              "scope": "global",
+              "metric": "questions",
+              "target": 500,
+              "actual": 500,
+              "overshoot": 0
+            },
+            {
+              "type": "round_end",
+              "reason": "round_questions_limit"
+            },
+            {
+              "type": "training_end",
+              "reason": "round_questions_limit"
+            }
+          ]
+        }
+      }
+    },
+    "S04": {
+      "summary": {
+        "round_id": "pilot-500",
+        "status": "completed",
+        "stop_reason": "round_questions_limit",
+        "training_finished": true,
+        "round": {
+          "steps": 125,
+          "questions": 500,
+          "sequence_tokens": 306948,
+          "supervised_tokens": 263442,
+          "padding_tokens": 0,
+          "updated_steps": 125,
+          "train_seconds": 164.3409084,
+          "peak_allocated": 11339267584,
+          "peak_reserved": 15380512768,
+          "loss_token_sum": 263923.54856956005,
+          "mean_loss": 1.001827911151449,
+          "tokens_per_second": 1867.7516328003942
+        },
+        "global": {
+          "steps": 125,
+          "questions": 500,
+          "sequence_tokens": 306948,
+          "supervised_tokens": 263442,
+          "padding_tokens": 0,
+          "updated_steps": 125,
+          "train_seconds": 164.3409084,
+          "peak_allocated": 11339267584,
+          "peak_reserved": 15380512768,
+          "loss_token_sum": 263923.54856956005,
+          "mean_loss": 1.001827911151449,
+          "tokens_per_second": 1867.7516328003942
+        },
+        "budgets": {
+          "round": {
+            "steps": {
+              "limit": null,
+              "actual": 125,
+              "remaining": null
+            },
+            "questions": {
+              "limit": 500,
+              "actual": 500,
+              "remaining": 0
+            },
+            "sequence_tokens": {
+              "limit": null,
+              "actual": 306948,
+              "remaining": null
+            },
+            "supervised_tokens": {
+              "limit": null,
+              "actual": 263442,
+              "remaining": null
+            }
+          },
+          "global": {
+            "steps": {
+              "limit": null,
+              "actual": 125,
+              "remaining": null
+            },
+            "questions": {
+              "limit": null,
+              "actual": 500,
+              "remaining": null
+            },
+            "sequence_tokens": {
+              "limit": null,
+              "actual": 306948,
+              "remaining": null
+            },
+            "supervised_tokens": {
+              "limit": null,
+              "actual": 263442,
+              "remaining": null
+            }
+          }
+        },
+        "checkpoints": [
+          "step-00000010",
+          "step-00000020",
+          "step-00000025",
+          "step-00000063",
+          "step-00000125"
+        ]
+      },
+      "checkpoints": {
+        "step-00000010": {
+          "progress": {
+            "loss_token_sum": 26179.80702793598,
+            "padding_tokens": 0,
+            "peak_allocated": 7111144448,
+            "peak_reserved": 9133096960,
+            "questions": 40,
+            "sequence_tokens": 21359,
+            "steps": 10,
+            "supervised_tokens": 18334,
+            "train_seconds": 11.30939368899999,
+            "updated_steps": 10
+          },
+          "triggers": [
+            {
+              "type": "threshold",
+              "scope": "global",
+              "metric": "steps",
+              "target": 10,
+              "actual": 10,
+              "overshoot": 0
+            },
+            {
+              "type": "threshold",
+              "scope": "global",
+              "metric": "questions",
+              "target": 40,
+              "actual": 40,
+              "overshoot": 0
+            }
+          ]
+        },
+        "step-00000020": {
+          "progress": {
+            "loss_token_sum": 49212.4429795742,
+            "padding_tokens": 0,
+            "peak_allocated": 7111144448,
+            "peak_reserved": 9133096960,
+            "questions": 80,
+            "sequence_tokens": 44713,
+            "steps": 20,
+            "supervised_tokens": 37276,
+            "train_seconds": 22.71339057000023,
+            "updated_steps": 20
+          },
+          "triggers": [
+            {
+              "type": "threshold",
+              "scope": "global",
+              "metric": "steps",
+              "target": 20,
+              "actual": 20,
+              "overshoot": 0
+            }
+          ]
+        },
+        "step-00000025": {
+          "progress": {
+            "loss_token_sum": 61410.059470415115,
+            "padding_tokens": 0,
+            "peak_allocated": 11096707072,
+            "peak_reserved": 12543066112,
+            "questions": 100,
+            "sequence_tokens": 57516,
+            "steps": 25,
+            "supervised_tokens": 48143,
+            "train_seconds": 29.27011883599971,
+            "updated_steps": 25
+          },
+          "triggers": [
+            {
+              "type": "threshold",
+              "scope": "global",
+              "metric": "questions",
+              "target": 100,
+              "actual": 100,
+              "overshoot": 0
+            }
+          ]
+        },
+        "step-00000063": {
+          "progress": {
+            "loss_token_sum": 140852.6395638585,
+            "padding_tokens": 0,
+            "peak_allocated": 11339267584,
+            "peak_reserved": 15380512768,
+            "questions": 252,
+            "sequence_tokens": 151040,
+            "steps": 63,
+            "supervised_tokens": 127717,
+            "train_seconds": 78.41431139799943,
+            "updated_steps": 63
+          },
+          "triggers": [
+            {
+              "type": "threshold",
+              "scope": "global",
+              "metric": "questions",
+              "target": 250,
+              "actual": 252,
+              "overshoot": 2
+            }
+          ]
+        },
+        "step-00000125": {
+          "progress": {
+            "loss_token_sum": 263923.54856956005,
+            "padding_tokens": 0,
+            "peak_allocated": 11339267584,
+            "peak_reserved": 15380512768,
+            "questions": 500,
+            "sequence_tokens": 306948,
+            "steps": 125,
+            "supervised_tokens": 263442,
+            "train_seconds": 164.3409084,
+            "updated_steps": 125
+          },
+          "triggers": [
+            {
+              "type": "threshold",
+              "scope": "global",
+              "metric": "questions",
+              "target": 500,
+              "actual": 500,
+              "overshoot": 0
+            },
+            {
+              "type": "round_end",
+              "reason": "round_questions_limit"
+            },
+            {
+              "type": "training_end",
+              "reason": "round_questions_limit"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "protocol": {
+    "model": "Qwen/Qwen3-0.6B",
+    "revision": "c1899de289a04d12100db370d81485cdf75e47ca",
+    "base_dtype": "float16",
+    "adapter_dtype": "float32",
+    "base_sha256": {
+      "config.json": "660db3b73d788119c04535e48cf9be5f55bc3100841a718637ae695b442f27dd",
+      "generation_config.json": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2",
+      "model.safetensors": "f47f71177f32bcd101b7573ec9171e6a57f4f4d31148d38e382306f42996874b",
+      "tokenizer_config.json": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101",
+      "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+    },
+    "dev_sha256": "63195a6f34a167de32b0ae65a3613f76bc9999ba0299035fecb9992f17b4f6f6",
+    "generation": {
+      "do_sample": true,
+      "temperature": 0.7,
+      "top_p": 0.8,
+      "top_k": 20,
+      "min_p": null,
+      "max_new_tokens": 4096,
+      "num_return_sequences": 1,
+      "repetition_penalty": 1.0
+    },
+    "prompt": "B",
+    "enable_thinking": false,
+    "seed": 42,
+    "batch_size": 2,
+    "benchmark": false,
+    "seed_policy": "base seed plus first original dev row index in each batch",
+    "question_ids": [
+      "test/algebra/1114",
+      "test/algebra/537",
+      "test/algebra/305",
+      "test/algebra/1094",
+      "test/algebra/710",
+      "test/algebra/1144",
+      "test/algebra/1065",
+      "test/counting_and_probability/15",
+      "test/counting_and_probability/404",
+      "test/intermediate_algebra/113",
+      "test/intermediate_algebra/387",
+      "test/intermediate_algebra/36",
+      "test/intermediate_algebra/293",
+      "test/intermediate_algebra/110",
+      "test/intermediate_algebra/832",
+      "test/intermediate_algebra/130",
+      "test/number_theory/129",
+      "test/number_theory/9",
+      "test/number_theory/382",
+      "test/number_theory/495",
+      "test/number_theory/264",
+      "test/number_theory/150",
+      "test/number_theory/77",
+      "test/precalculus/478",
+      "test/precalculus/261",
+      "test/precalculus/426",
+      "test/precalculus/90",
+      "test/precalculus/159",
+      "test/precalculus/147",
+      "test/precalculus/463"
+    ],
+    "engine": "transformers",
+    "source_sha256": {
+      "student/checkpoint_eval.py": "464a50c886334424575f75eb40c4fcb4cb0b406a80f1c4923950c2bebde69f74",
+      "student/evaluate.py": "df6797f647714624f415650394ee2eea0943d27a73ad21116f25e330ac71fd96",
+      "student/model.py": "c12bbaf10576e5ea3f26271ba4259af8eb7258f0356a3b33fc051e09f3ffa1c8",
+      "student/encode.py": "346ae01996f6b4db79d88a3ed2d202646b8697dc8e7ea71ad96e9b491449f473",
+      "math_utils.py": "19468ba72362874b66dc6bd2b66ca72ae4bc59cca7e9c9626d005f2f77e502d4"
+    },
+    "device": "Tesla T4",
+    "device_bytes": 15636037632,
+    "device_capability": [
+      7,
+      5
+    ],
+    "runtime": {
+      "system": "Linux",
+      "cuda": "13.0",
+      "cudnn": 92700,
+      "driver": [
+        "580.178.04"
+      ],
+      "native_bf16": false,
+      "matmul_precision": "highest",
+      "tf32_cudnn": true,
+      "grader_versions": {
+        "sympy": "1.14.0",
+        "latex2sympy2-extended": "1.11.0"
+      },
+      "sdpa": {
+        "flash": true,
+        "mem_efficient": true,
+        "math": true,
+        "cudnn": true
+      }
+    },
+    "python": "3.13.16",
+    "versions": {
+      "torch": "2.11.0+cu130",
+      "transformers": "5.20.2",
+      "peft": "0.21.2",
+      "accelerate": "1.15.0",
+      "tokenizers": "0.23.3",
+      "safetensors": "0.8.0",
+      "jinja2": "3.1.6",
+      "math-verify": "0.9.0",
+      "antlr4-python3-runtime": "4.13.2",
+      "pyarrow": "23.0.1"
+    }
+  }
+}

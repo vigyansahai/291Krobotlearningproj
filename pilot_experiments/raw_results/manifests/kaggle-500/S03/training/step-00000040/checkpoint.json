@@ -1,0 +1,139 @@
+{
+  "format": 2,
+  "state": {
+    "finished": false,
+    "identity": {
+      "base": {
+        "device": "cuda:0",
+        "dtype": "float16",
+        "gradient_checkpointing": false,
+        "model_id": "Qwen/Qwen3-0.6B",
+        "revision": "c1899de289a04d12100db370d81485cdf75e47ca"
+      },
+      "lora": {
+        "adapter_dtype": "float32",
+        "alpha": 8,
+        "bias": "none",
+        "dropout": 0.0,
+        "initialization": "standard",
+        "rank": 4,
+        "target_layers": null,
+        "target_modules": [
+          "q_proj",
+          "v_proj"
+        ]
+      },
+      "optimizer": {
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "eps": 1e-08,
+        "lr": 0.0002,
+        "weight_decay": 0.0
+      },
+      "seed": 42
+    },
+    "progress": {
+      "loss_token_sum": 22005.324817955494,
+      "padding_tokens": 0,
+      "peak_allocated": 7108850176,
+      "peak_reserved": 9128902656,
+      "questions": 40,
+      "sequence_tokens": 21359,
+      "steps": 40,
+      "supervised_tokens": 18334,
+      "train_seconds": 12.343398096999863,
+      "updated_steps": 40
+    },
+    "round": {
+      "budget": {
+        "questions": 500,
+        "sequence_tokens": null,
+        "steps": null,
+        "supervised_tokens": null
+      },
+      "id": "pilot-500",
+      "progress": {
+        "loss_token_sum": 22005.324817955494,
+        "padding_tokens": 0,
+        "peak_allocated": 7108850176,
+        "peak_reserved": 9128902656,
+        "questions": 40,
+        "sequence_tokens": 21359,
+        "steps": 40,
+        "supervised_tokens": 18334,
+        "train_seconds": 12.343398096999863,
+        "updated_steps": 40
+      },
+      "signature": "1c62b051dcf36a45b283bbdef05ac9dea81e1cda0a71b9a127cf864d8514c7b1",
+      "stop_reason": null
+    },
+    "round_ids": [
+      "pilot-500"
+    ],
+    "run_id": "4c749650526b4f47ae3e05ce5facf6d6",
+    "total_budget": {
+      "questions": null,
+      "sequence_tokens": null,
+      "steps": null,
+      "supervised_tokens": null
+    }
+  },
+  "budgets": {
+    "round": {
+      "steps": {
+        "limit": null,
+        "actual": 40,
+        "remaining": null
+      },
+      "questions": {
+        "limit": 500,
+        "actual": 40,
+        "remaining": 460
+      },
+      "sequence_tokens": {
+        "limit": null,
+        "actual": 21359,
+        "remaining": null
+      },
+      "supervised_tokens": {
+        "limit": null,
+        "actual": 18334,
+        "remaining": null
+      }
+    },
+    "global": {
+      "steps": {
+        "limit": null,
+        "actual": 40,
+        "remaining": null
+      },
+      "questions": {
+        "limit": null,
+        "actual": 40,
+        "remaining": null
+      },
+      "sequence_tokens": {
+        "limit": null,
+        "actual": 21359,
+        "remaining": null
+      },
+      "supervised_tokens": {
+        "limit": null,
+        "actual": 18334,
+        "remaining": null
+      }
+    }
+  },
+  "triggers": [
+    {
+      "type": "threshold",
+      "scope": "global",
+      "metric": "questions",
+      "target": 40,
+      "actual": 40,
+      "overshoot": 0
+    }
+  ]
+}

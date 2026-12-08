@@ -1,0 +1,36 @@
+experiment,platform,training,evaluation,exported,local,analysis_coverage
+E01,ECI,complete,Dev-64 endpoint complete,yes,yes,Endpoint and training; E02 also has three actual intermediate scores
+E02,ECI,complete,Dev-64 endpoint complete,yes,yes,Endpoint and training; E02 also has three actual intermediate scores
+E03,ECI,complete,Dev-64 endpoint complete,yes,yes,Endpoint and training; E02 also has three actual intermediate scores
+E04,ECI,complete,Dev-64 endpoint complete,yes,yes,Endpoint and training; E02 also has three actual intermediate scores
+E05,ECI,complete,Dev-64 endpoint complete,yes,yes,Endpoint and training; E02 also has three actual intermediate scores
+E06,ECI,complete,Dev-64 endpoint complete,yes,yes,Endpoint and training; E02 also has three actual intermediate scores
+E07,ECI,complete,Dev-64 endpoint complete,yes,yes,Endpoint and training; E02 also has three actual intermediate scores
+E08,ECI,complete,Dev-64 endpoint complete,yes,yes,Endpoint and training; E02 also has three actual intermediate scores
+E09,ECI,complete,Dev-64 endpoint complete,yes,yes,Endpoint and training; E02 also has three actual intermediate scores
+E10,ECI,complete,Dev-64 endpoint complete,yes,yes,Endpoint and training; E02 also has three actual intermediate scores
+E11,ECI,unverified,unverified,not located,design only,3890 failed validation per supplied report; learning unavailable
+E12,ECI,unverified,unverified,not located,design only,3890 failed validation per supplied report; learning unavailable
+E13,ECI,unverified,unverified,not located,design only,3890 failed validation per supplied report; learning unavailable
+E14,ECI,unverified,unverified,not located,design only,3890 failed validation per supplied report; learning unavailable
+S01,Kaggle,complete,Dev-30 q500 complete,yes,archives,Training and endpoints; no intermediate scores
+S02,Kaggle,complete,Dev-30 q500 complete,yes,archives,Training and endpoints; no intermediate scores
+S03,Kaggle,complete,Dev-30 q500 complete,yes,archives,Training and endpoints; no intermediate scores
+S04,Kaggle,complete,Dev-30 q500 complete,yes,archives,Training and endpoints; no intermediate scores
+S05,Kaggle,complete,unverified,training only,archives,Training and milestone Loss; no accuracy
+S06,Kaggle,complete,unverified,training only,archives,Training and milestone Loss; no accuracy
+S07,Kaggle,complete,unverified,training only,archives,Training and milestone Loss; no accuracy
+S08,Kaggle,complete,unverified,training only,archives,Training and milestone Loss; no accuracy
+S09,Kaggle,complete,unverified,training only,archives,Training and milestone Loss; no accuracy
+S10,Kaggle,complete,unverified,training only,archives,Training and milestone Loss; no accuracy
+ECI B1/B2/B4 Base and E07,ECI,existing checkpoint,fixed eight complete,yes,yes,Inference throughput
+Colab FP16 two-round smoke,Colab,complete,fixed eight complete,yes,archive,Precision only; no paired Base
+FP16 validation retry,Kaggle,passed validation,not applicable,yes,archives,Numerical verification
+FP16 validation ranks 2/4/8,Kaggle,passed validation,not applicable,yes,archives,Numerical verification
+Standalone FP16 batch capacity,Kaggle,unverified,not applicable,not located,no,Expected report files in ARTIFACT_STATUS.md
+vLLM offline Base and adapters,Kaggle,existing checkpoints,Base smoke reported; offline exports unverified,not located,no,No offline numerical analysis
+Standalone formal MathOnly snapshot,cloud platform not embedded,partial,not present,partial,archive,"19 saved rounds, 475 updates; log extends to 489"
+Team formal Controller,team cloud,team-reported complete,team-reported complete,not located,no final artifact,No formal numerical analysis
+Team formal fixed policies,team cloud,team-reported complete,team-reported complete,not located,no final artifact,No formal numerical analysis
+Team formal official MATH,team cloud,team-reported complete,team-reported complete,not located,no final artifact,No formal numerical analysis
+Team formal Test,team cloud,team-reported complete,team-reported complete,not located,no final artifact,No formal numerical analysis

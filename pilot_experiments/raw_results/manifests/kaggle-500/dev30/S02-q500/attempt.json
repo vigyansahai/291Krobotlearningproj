@@ -1,0 +1,20 @@
+{
+  "batch_size": 2,
+  "device": "cuda:0",
+  "wall_seconds": 635.6408154049996,
+  "new_questions": 30,
+  "questions_per_second": 0.047196465791589315,
+  "states": {
+    "S02-q500": {
+      "previously_completed": 0,
+      "tokenizer_load_seconds": 8.748819454000113,
+      "model_load_seconds": 3.687797283999771,
+      "load_peak_allocated_bytes": 1659389440,
+      "load_peak_reserved_bytes": 1669332992,
+      "status": "completed",
+      "wall_seconds": 628.4192090110005,
+      "new_questions": 30,
+      "questions_per_second": 0.04773883352040381
+    }
+  }
+}

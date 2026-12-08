@@ -1,0 +1,2 @@
+# Keep the raw artifact bytes consistent with the indexed SHA-256 values.
+raw_results/** -text

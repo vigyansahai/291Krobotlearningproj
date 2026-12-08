@@ -1,0 +1,12 @@
+{
+  "status": "completed",
+  "completed": 8,
+  "planned": 8,
+  "correct": 0,
+  "truncated": 0,
+  "generated_tokens": 3914,
+  "generation_seconds": 130.63537754490972,
+  "tokens_per_second": 29.961256082062828,
+  "peak_allocated_bytes": 1459355648,
+  "peak_reserved_bytes": 1600126976
+}

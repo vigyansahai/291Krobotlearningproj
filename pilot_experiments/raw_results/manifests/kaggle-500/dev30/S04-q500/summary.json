@@ -1,0 +1,22 @@
+{
+  "S04-q500": {
+    "status": "completed",
+    "completed": 30,
+    "planned": 30,
+    "correct": 1,
+    "truncated": 2,
+    "generated_tokens": 24405,
+    "generation_seconds": 932.8729664320008,
+    "tokens_per_second": 26.161118263875572,
+    "generation_questions_per_second": 0.03215871943930618,
+    "accuracy": 0.03333333333333333,
+    "peak_allocated_bytes": 2257417216,
+    "peak_reserved_bytes": 3028287488,
+    "decode_slots": 35366,
+    "decode_slots_per_second": 37.9108423896834,
+    "input_seconds": 0.059657022999999754,
+    "postprocess_seconds": 0.7363830430003873,
+    "max_generated_tokens": 4096,
+    "attempt_answer_write_seconds": 0.10524371300107305
+  }
+}

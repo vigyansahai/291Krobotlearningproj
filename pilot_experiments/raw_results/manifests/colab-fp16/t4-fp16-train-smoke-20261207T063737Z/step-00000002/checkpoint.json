@@ -1,0 +1,145 @@
+{
+  "format": 2,
+  "state": {
+    "finished": true,
+    "identity": {
+      "base": {
+        "device": "cuda:0",
+        "dtype": "float16",
+        "gradient_checkpointing": false,
+        "model_id": "Qwen/Qwen3-0.6B",
+        "revision": "c1899de289a04d12100db370d81485cdf75e47ca"
+      },
+      "lora": {
+        "adapter_dtype": "float32",
+        "alpha": 8,
+        "bias": "none",
+        "dropout": 0.0,
+        "initialization": "standard",
+        "rank": 4,
+        "target_layers": null,
+        "target_modules": [
+          "q_proj",
+          "v_proj"
+        ]
+      },
+      "optimizer": {
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "eps": 1e-08,
+        "lr": 0.0002,
+        "weight_decay": 0.0
+      },
+      "seed": 42,
+      "updates": {
+        "gradient_clip_norm": 1.0,
+        "scheduler_gamma": 0.5,
+        "scheduler_step_size": 1
+      }
+    },
+    "progress": {
+      "loss_token_sum": 3209.4031143188477,
+      "padding_tokens": 0,
+      "peak_allocated": 4521275904,
+      "peak_reserved": 4831838208,
+      "questions": 4,
+      "sequence_tokens": 2242,
+      "steps": 2,
+      "supervised_tokens": 1989,
+      "train_seconds": 2.1784277229999134,
+      "updated_steps": 2
+    },
+    "round": {
+      "budget": {
+        "questions": null,
+        "sequence_tokens": null,
+        "steps": null,
+        "supervised_tokens": null
+      },
+      "id": "mistake-smoke",
+      "progress": {
+        "loss_token_sum": 1270.990424156189,
+        "padding_tokens": 0,
+        "peak_allocated": 4252464128,
+        "peak_reserved": 4584374272,
+        "questions": 2,
+        "sequence_tokens": 1012,
+        "steps": 1,
+        "supervised_tokens": 890,
+        "train_seconds": 0.9581899939998948,
+        "updated_steps": 1
+      },
+      "signature": "42e7a79cf2e363b5633aa3478cfee859a5f85e9123d291f77f2c731df996e0bd",
+      "stop_reason": "data_exhausted"
+    },
+    "round_ids": [
+      "principle-smoke",
+      "mistake-smoke"
+    ],
+    "run_id": "f48ae0464ce5494fa04cdff6f08d21bf",
+    "total_budget": {
+      "questions": null,
+      "sequence_tokens": null,
+      "steps": null,
+      "supervised_tokens": null
+    }
+  },
+  "budgets": {
+    "round": {
+      "steps": {
+        "limit": null,
+        "actual": 1,
+        "remaining": null
+      },
+      "questions": {
+        "limit": null,
+        "actual": 2,
+        "remaining": null
+      },
+      "sequence_tokens": {
+        "limit": null,
+        "actual": 1012,
+        "remaining": null
+      },
+      "supervised_tokens": {
+        "limit": null,
+        "actual": 890,
+        "remaining": null
+      }
+    },
+    "global": {
+      "steps": {
+        "limit": null,
+        "actual": 2,
+        "remaining": null
+      },
+      "questions": {
+        "limit": null,
+        "actual": 4,
+        "remaining": null
+      },
+      "sequence_tokens": {
+        "limit": null,
+        "actual": 2242,
+        "remaining": null
+      },
+      "supervised_tokens": {
+        "limit": null,
+        "actual": 1989,
+        "remaining": null
+      }
+    }
+  },
+  "triggers": [
+    {
+      "type": "round_end",
+      "reason": "data_exhausted"
+    },
+    {
+      "type": "training_end",
+      "reason": "data_exhausted"
+    }
+  ]
+}

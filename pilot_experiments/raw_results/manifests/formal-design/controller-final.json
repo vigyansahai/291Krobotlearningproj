@@ -1,0 +1,32 @@
+{
+  "model_dir": "../models/qwen3-0.6b",
+  "dtype": "bfloat16",
+  "device": "cuda:0",
+  "seed": 42,
+  "lora": {
+    "rank": 4,
+    "alpha": 8,
+    "target_modules": [
+      "q_proj",
+      "v_proj"
+    ],
+    "adapter_dtype": "float32"
+  },
+  "optimizer": {
+    "lr": 2e-05
+  },
+  "training_prompt": "B",
+  "max_length": 3072,
+  "micro_batch_size": 1,
+  "accumulation": 1,
+  "round_budget": {
+    "questions": 25
+  },
+  "total_budget": {},
+  "checkpoint_steps": [],
+  "reward_seed": 42,
+  "reward_batch_size": 1,
+  "eval_backend": "vllm",
+  "eval_samples": 4,
+  "vllm_gpu_memory": 0.25
+}

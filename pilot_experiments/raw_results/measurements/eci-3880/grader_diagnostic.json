@@ -1,0 +1,63 @@
+{
+  "scope": "Dev only; existing extracted, non-exact boxes; original scores retained",
+  "method": "Math-Verify parse/verify with their internal timeouts disabled on Windows. Process launched with an external time limit. No-box and exact cases were audited separately.",
+  "versions": {
+    "math-verify": "0.9.0",
+    "antlr4-python3-runtime": "4.13.2",
+    "sympy": "1.13.1",
+    "latex2sympy2-extended": "1.11.0"
+  },
+  "checked": 779,
+  "errors": [],
+  "disagreements": 0,
+  "positive_in_either": [
+    {
+      "state": "E01-step-0100",
+      "id": "test/algebra/1144",
+      "gold": "2",
+      "answer": "a=2",
+      "recorded_correct": true,
+      "diagnostic_correct": true,
+      "gold_parse": [
+        "2",
+        "'2'"
+      ],
+      "answer_parse": [
+        "Eq(a, 2)",
+        "'a=2'"
+      ]
+    },
+    {
+      "state": "E08-step-0100",
+      "id": "test/algebra/537",
+      "gold": "4",
+      "answer": "\\frac{64}{16}",
+      "recorded_correct": true,
+      "diagnostic_correct": true,
+      "gold_parse": [
+        "4",
+        "'4'"
+      ],
+      "answer_parse": [
+        "4",
+        "'\\\\frac{64}{16}'"
+      ]
+    },
+    {
+      "state": "E02-step-0050",
+      "id": "test/algebra/1114",
+      "gold": "(6,7)",
+      "answer": "\\left(6,7\\right)",
+      "recorded_correct": true,
+      "diagnostic_correct": true,
+      "gold_parse": [
+        "Interval.open(6, 7)",
+        "'(6,7)'"
+      ],
+      "answer_parse": [
+        "Interval.open(6, 7)",
+        "'(6,7)'"
+      ]
+    }
+  ]
+}

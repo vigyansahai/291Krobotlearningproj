@@ -1,0 +1,150 @@
+{
+  "format": 2,
+  "state": {
+    "finished": false,
+    "identity": {
+      "base": {
+        "device": "cuda:0",
+        "dtype": "float16",
+        "gradient_checkpointing": false,
+        "model_id": "Qwen/Qwen3-0.6B",
+        "revision": "c1899de289a04d12100db370d81485cdf75e47ca"
+      },
+      "lora": {
+        "adapter_dtype": "float32",
+        "alpha": 8,
+        "bias": "none",
+        "dropout": 0.0,
+        "initialization": "standard",
+        "rank": 4,
+        "target_layers": null,
+        "target_modules": [
+          "q_proj",
+          "v_proj"
+        ]
+      },
+      "optimizer": {
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "eps": 1e-08,
+        "lr": 2e-05,
+        "weight_decay": 0.0
+      },
+      "seed": 42
+    },
+    "progress": {
+      "loss_token_sum": 161914.40622606874,
+      "padding_tokens": 0,
+      "peak_allocated": 11676134912,
+      "peak_reserved": 14862516224,
+      "questions": 400,
+      "sequence_tokens": 215315,
+      "steps": 400,
+      "supervised_tokens": 176672,
+      "train_seconds": 125.34339079499114,
+      "updated_steps": 400
+    },
+    "round": {
+      "budget": {
+        "questions": 25,
+        "sequence_tokens": null,
+        "steps": null,
+        "supervised_tokens": null
+      },
+      "id": "15",
+      "progress": {
+        "loss_token_sum": 8234.148425221443,
+        "padding_tokens": 0,
+        "peak_allocated": 8983128064,
+        "peak_reserved": 14862516224,
+        "questions": 25,
+        "sequence_tokens": 13010,
+        "steps": 25,
+        "supervised_tokens": 10727,
+        "train_seconds": 8.31707884899879,
+        "updated_steps": 25
+      },
+      "signature": "10a5f39e3767227b76f05754728ef77f16b4c45aa813b950d1ac856c50ec4522",
+      "stop_reason": "round_questions_limit"
+    },
+    "round_ids": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15"
+    ],
+    "run_id": "d4993f1896784688b60b43da0c1478cb",
+    "total_budget": {
+      "questions": null,
+      "sequence_tokens": null,
+      "steps": null,
+      "supervised_tokens": null
+    }
+  },
+  "budgets": {
+    "round": {
+      "steps": {
+        "limit": null,
+        "actual": 25,
+        "remaining": null
+      },
+      "questions": {
+        "limit": 25,
+        "actual": 25,
+        "remaining": 0
+      },
+      "sequence_tokens": {
+        "limit": null,
+        "actual": 13010,
+        "remaining": null
+      },
+      "supervised_tokens": {
+        "limit": null,
+        "actual": 10727,
+        "remaining": null
+      }
+    },
+    "global": {
+      "steps": {
+        "limit": null,
+        "actual": 400,
+        "remaining": null
+      },
+      "questions": {
+        "limit": null,
+        "actual": 400,
+        "remaining": null
+      },
+      "sequence_tokens": {
+        "limit": null,
+        "actual": 215315,
+        "remaining": null
+      },
+      "supervised_tokens": {
+        "limit": null,
+        "actual": 176672,
+        "remaining": null
+      }
+    }
+  },
+  "triggers": [
+    {
+      "type": "round_end",
+      "reason": "round_questions_limit"
+    }
+  ]
+}
