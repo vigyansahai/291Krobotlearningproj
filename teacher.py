@@ -6,7 +6,7 @@ Each request is prompts/<format>.md followed by one problem. Needs OPENAI_API_KE
     python teacher.py --prompt principle --n 5
 
 The same --seed (and --subject) picks the same problems for every format, and a larger --n only adds to them.
-Results are appended to teacher_outputs/<format>.jsonl; problems already there are skipped.
+Results are appended to <out-dir>/<format>.jsonl (default teacher_outputs); problems already there are skipped.
 """
 import argparse
 import json
@@ -33,18 +33,23 @@ def main():
     ap.add_argument("--subject", help="only this subject, e.g. intermediate_algebra")
     ap.add_argument("--seed", type=int, default=0)
     ap.add_argument("--workers", type=int, default=8, help="requests in flight at once")
+    ap.add_argument("--out-dir", default="teacher_outputs", help="use another folder to try out prompt changes")
+    ap.add_argument("--layout", action="store_true", help="also send prompts/layout.md (the student's own layout)")
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
 
     instructions = (ROOT / "prompts" / f"{args.prompt}.md").read_text().strip()
     if not instructions:
         raise SystemExit(f"prompts/{args.prompt}.md is empty; write the prompt first.")
+    if args.layout:
+        instructions += "\n\n" + (ROOT / "prompts" / "layout.md").read_text().strip()
+        instructions += "\nThe <solution> and </solution> tags still go around this whole layout."
     rows = [json.loads(line) for line in (ROOT / "splits" / "train_pool.jsonl").open()]
     rows = [r for r in rows if not args.subject or r["subject"] == args.subject]
     random.Random(args.seed).shuffle(rows)
     rows = rows[:args.n]
 
-    out_path = ROOT / "teacher_outputs" / f"{args.prompt}.jsonl"
+    out_path = ROOT / args.out_dir / f"{args.prompt}.jsonl"
     done = {json.loads(line)["id"] for line in out_path.open()} if out_path.exists() else set()
     todo = [r for r in rows if r["id"] not in done]
     print(f"{len(rows)} problems selected, {len(rows) - len(todo)} already done, {len(todo)} to request")
@@ -63,7 +68,7 @@ def main():
     def ask(r):
         return client.responses.create(model=MODEL, reasoning={"effort": EFFORT}, input=build(r))
 
-    out_path.parent.mkdir(exist_ok=True)
+    out_path.parent.mkdir(parents=True, exist_ok=True)
     with out_path.open("a") as f, ThreadPoolExecutor(args.workers) as pool:
         futures = {pool.submit(ask, r): r for r in todo}
         for i, future in enumerate(as_completed(futures), 1):

@@ -1,0 +1,2642 @@
+[
+ {
+  "id": "train/algebra/599",
+  "format": "mathOnly",
+  "kind": "control",
+  "subject": "algebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/algebra/613",
+  "format": "mistake",
+  "kind": "control",
+  "subject": "algebra",
+  "verdict": "minor",
+  "type": "bad_logic",
+  "quote": "Multiplying the count equation by $30$ cents first makes the subtraction valid.",
+  "why": "Subtracting the unscaled count equation is algebraically valid (it just does not eliminate x), so the warning is misleading, though the actual steps are correct."
+ },
+ {
+  "id": "train/algebra/900",
+  "format": "principle",
+  "kind": "control",
+  "subject": "algebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/algebra/405",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "algebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/algebra/997",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "algebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/algebra/0",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "algebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/algebra/176",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "algebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/algebra/1596",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "algebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/algebra/348",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "algebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/algebra/1030",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "algebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/algebra/1343",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "algebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/algebra/385",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "algebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/algebra/1236",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "algebra",
+  "verdict": "minor",
+  "type": "bad_logic",
+  "quote": "If $ g(x) $ has degree greater than 4, then the $ -7x^4 $ term in $ f(x) $ cannot be canceled",
+  "why": "A higher-degree g can still cancel the x^4 term; the real reason is that g's leading term survives, although the conclusion drawn is correct."
+ },
+ {
+  "id": "train/algebra/596",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "algebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/algebra/1556",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "algebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/algebra/1623",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "algebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/algebra/200",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "algebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/algebra/1436",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "algebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/algebra/942",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "algebra",
+  "verdict": "minor",
+  "type": "wrong_math",
+  "quote": "an argument of $\\frac{\\pi}{4}$, since it lies on the unit circle in the first quadrant",
+  "why": "1+i has modulus sqrt(2) and is not on the unit circle (only (1+i)/sqrt(2) is), a slip that does not affect the computation."
+ },
+ {
+  "id": "train/algebra/1",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "algebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/algebra/1731",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "algebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/algebra/551",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "algebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/algebra/1137",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "algebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/algebra/653",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "algebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/algebra/6",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "algebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/algebra/161",
+  "format": "mathOnly",
+  "kind": "control",
+  "subject": "algebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/algebra/788",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "algebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/algebra/121",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "algebra",
+  "verdict": "major",
+  "type": "bad_logic",
+  "quote": "Note: The equality $ a = 9 $ does not satisfy the strict inequality $ a < 9 $, so it is excluded.",
+  "why": "It declares a = 9 excluded and then counts a = 9 as a valid value, a direct self-contradiction."
+ },
+ {
+  "id": "train/algebra/978",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "algebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/algebra/487",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "algebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/algebra/1435",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "algebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/algebra/1588",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "algebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/algebra/845",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "algebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/algebra/1653",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "algebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/algebra/1043",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "algebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/algebra/761",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "algebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/algebra/245",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "algebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/algebra/1338",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "algebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/algebra/437",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "algebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/algebra/34",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "algebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/algebra/1570",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "algebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/algebra/1269",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "algebra",
+  "verdict": "major",
+  "type": "wrong_math",
+  "quote": "|a - b| = \\left| (a + 4) - 4 - [(b - 3) + 3] + 7 \\right| = \\left| (a + 4) - (b - 3) - 7 \\right|",
+  "why": "The middle expression equals |a-b+7|, so both equalities in this chain cannot hold and it is a false equation."
+ },
+ {
+  "id": "train/algebra/442",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "algebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/algebra/1245",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "algebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/counting_and_probability/367",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "counting_and_probability",
+  "verdict": "minor",
+  "type": "wrong_math",
+  "quote": "In each $K_4$, the remaining 2 edges of the cycle must form a **path** through all 4 vertices.",
+  "why": "A path through 4 vertices has 3 edges, and the earlier 'non-adjacent to exactly one vertex' line inverts adjacency in H, though the counts are right."
+ },
+ {
+  "id": "train/counting_and_probability/181",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "counting_and_probability",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/counting_and_probability/580",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "counting_and_probability",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/counting_and_probability/533",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "counting_and_probability",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/counting_and_probability/550",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "counting_and_probability",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/counting_and_probability/589",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "counting_and_probability",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/counting_and_probability/354",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "counting_and_probability",
+  "verdict": "minor",
+  "type": "wrong_math",
+  "quote": "each of the three attributes (shape, color, shade) can take on one of three values: light, medium, or dark.",
+  "why": "Only shade takes the values light, medium or dark; the counting itself is correct."
+ },
+ {
+  "id": "train/counting_and_probability/415",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "counting_and_probability",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/counting_and_probability/278",
+  "format": "mathOnly",
+  "kind": "control",
+  "subject": "counting_and_probability",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/counting_and_probability/492",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "counting_and_probability",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/counting_and_probability/461",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "counting_and_probability",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/counting_and_probability/313",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "counting_and_probability",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/counting_and_probability/663",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "counting_and_probability",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/counting_and_probability/121",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "counting_and_probability",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/counting_and_probability/314",
+  "format": "mathOnly",
+  "kind": "control",
+  "subject": "counting_and_probability",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/counting_and_probability/485",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "counting_and_probability",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/counting_and_probability/609",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "counting_and_probability",
+  "verdict": "major",
+  "type": "wrong_math",
+  "quote": "E = \\frac{\\sum (\\text{number of digits} \\times \\text{probability of outcome})}{\\text{total number of outcomes}}",
+  "why": "The stated expected-value formula is false (it divides by 12 again after weighting by probability) and is not the one actually used."
+ },
+ {
+  "id": "train/counting_and_probability/511",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "counting_and_probability",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/counting_and_probability/559",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "counting_and_probability",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/counting_and_probability/397",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "counting_and_probability",
+  "verdict": "major",
+  "type": "bad_logic",
+  "quote": "a + b + c = 3r = 15 \\Rightarrow r = 5",
+  "why": "Equating the number of runs with the number of chairs is invalid, yielding N=216, which contradicts the appended 346."
+ },
+ {
+  "id": "train/counting_and_probability/371",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "counting_and_probability",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/counting_and_probability/9",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "counting_and_probability",
+  "verdict": "major",
+  "type": "wrong_math",
+  "quote": "= 800 + \\left(3600 - 1800\\right) = 800 + 1800 = 2600",
+  "why": "The integral equals 200, not 1800, so the solution concludes 13/18 instead of 5/18."
+ },
+ {
+  "id": "train/counting_and_probability/299",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "counting_and_probability",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/counting_and_probability/408",
+  "format": "principle",
+  "kind": "control",
+  "subject": "counting_and_probability",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/counting_and_probability/642",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "counting_and_probability",
+  "verdict": "minor",
+  "type": "unsupported_jump",
+  "quote": "we conclude that $ z \\in \\{6, 7, 8, 9\\} $.",
+  "why": "The case z=9 is listed but never checked (it is trivially impossible)."
+ },
+ {
+  "id": "train/counting_and_probability/487",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "counting_and_probability",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/counting_and_probability/316",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "counting_and_probability",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/counting_and_probability/674",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "counting_and_probability",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/counting_and_probability/357",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "counting_and_probability",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/counting_and_probability/388",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "counting_and_probability",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/counting_and_probability/280",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "counting_and_probability",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/counting_and_probability/171",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "counting_and_probability",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/counting_and_probability/732",
+  "format": "mistake",
+  "kind": "control",
+  "subject": "counting_and_probability",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/counting_and_probability/767",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "counting_and_probability",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/counting_and_probability/110",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "counting_and_probability",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/counting_and_probability/266",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "counting_and_probability",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/counting_and_probability/600",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "counting_and_probability",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/counting_and_probability/234",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "counting_and_probability",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/counting_and_probability/271",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "counting_and_probability",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/counting_and_probability/438",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "counting_and_probability",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/counting_and_probability/333",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "counting_and_probability",
+  "verdict": "major",
+  "type": "wrong_math",
+  "quote": "Thus, the total number of valid arrangements is:  $$ 35 \\times 1 = 35",
+  "why": "The number of valid arrangements is 56*35=1960, not 35, which also contradicts the final ratio."
+ },
+ {
+  "id": "train/counting_and_probability/244",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "counting_and_probability",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/counting_and_probability/554",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "counting_and_probability",
+  "verdict": "major",
+  "type": "wrong_math",
+  "quote": "the total number of unit cubes with at least one painted face is $4 + 4 - 4 = 4$.",
+  "why": "The number of painted cubes is 16+16-4=28, not 4, contradicting the 36 unpainted cubes."
+ },
+ {
+  "id": "train/counting_and_probability/385",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "counting_and_probability",
+  "verdict": "minor",
+  "type": "none",
+  "quote": "we must choose one roll of each type from the remaining 2 types",
+  "why": "It should say the remaining 2 rolls of each type; the count is correct."
+ },
+ {
+  "id": "train/intermediate_algebra/161",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "intermediate_algebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/intermediate_algebra/609",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "intermediate_algebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/intermediate_algebra/1052",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "intermediate_algebra",
+  "verdict": "major",
+  "type": "wrong_math",
+  "quote": "\\frac{d}{dx} \\left( \\log \\left( \\frac{1 - x^{2^{N+1}}}{1 - x} \\right) \\right) = \\frac{x}{1 - x} - \\frac{2^{N+1} x^{2^{N+1}}}{1 - x^{2^{N+1}}}.",
+  "why": "The derivative stated is false (that is x times the derivative), and the left side's logarithmic derivative is likewise missing the factor x."
+ },
+ {
+  "id": "train/intermediate_algebra/132",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "intermediate_algebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/intermediate_algebra/1241",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "intermediate_algebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/intermediate_algebra/620",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "intermediate_algebra",
+  "verdict": "major",
+  "type": "wrong_math",
+  "quote": "= w\\overline{w} + 4w - 3iw + 4\\overline{w} + 16 - 12i + 3i\\overline{w} - 9i\\overline{w}",
+  "why": "Both product expansions are false and do not add up to the claimed 2|w|^2 + 50."
+ },
+ {
+  "id": "train/intermediate_algebra/140",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "intermediate_algebra",
+  "verdict": "major",
+  "type": "wrong_math",
+  "quote": "If $x = 0$ or $x = 1$, then $G = 0$ for all $y$, giving only integer values of $y$.",
+  "why": "G is not zero for all y there (G = y^3 - y), a false and self-contradictory claim; p(0,y) also drops the a_9 y^3 term."
+ },
+ {
+  "id": "train/intermediate_algebra/1118",
+  "format": "mathOnly",
+  "kind": "control",
+  "subject": "intermediate_algebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/intermediate_algebra/481",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "intermediate_algebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/intermediate_algebra/376",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "intermediate_algebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/intermediate_algebra/1276",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "intermediate_algebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/intermediate_algebra/198",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "intermediate_algebra",
+  "verdict": "major",
+  "type": "wrong_math",
+  "quote": "$ -72 = 2cd \\Rightarrow d = -6 $",
+  "why": "The x^3 equation is false (2cd = 0 here; it should be 12d + 2bc = 4b - 72), the leading term is given as 2na x^{n-1}, and a = 6 is assumed without derivation."
+ },
+ {
+  "id": "train/intermediate_algebra/1277",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "intermediate_algebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/intermediate_algebra/634",
+  "format": "mistake",
+  "kind": "control",
+  "subject": "intermediate_algebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/intermediate_algebra/109",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "intermediate_algebra",
+  "verdict": "major",
+  "type": "wrong_math",
+  "quote": "- 2(s_1 + s_4 + s_2\\omega^2 + s_3\\omega + s_4\\omega^2) = 0",
+  "why": "F(omega) is wrong (has s_4 omega^2 in place of omega), so the stated simplified equation does not follow from these lines."
+ },
+ {
+  "id": "train/intermediate_algebra/1288",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "intermediate_algebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/intermediate_algebra/265",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "intermediate_algebra",
+  "verdict": "major",
+  "type": "wrong_math",
+  "quote": "g(x) = x^3 - x^2 - 30x + 50 - 20 + 2 = x^3 - x^2 - 30x + 32",
+  "why": "For m = -5 the x coefficient is -20, not -30, and the following factorization contradicts the written cubic."
+ },
+ {
+  "id": "train/intermediate_algebra/852",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "intermediate_algebra",
+  "verdict": "major",
+  "type": "wrong_math",
+  "quote": "\\frac{\\sqrt{18}}{\\sqrt{N}} = \\frac{3}{\\sqrt{N}}",
+  "why": "sqrt(18) is 3 sqrt(2), so the solution derives and 'verifies' the wrong value N = 4."
+ },
+ {
+  "id": "train/intermediate_algebra/764",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "intermediate_algebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/intermediate_algebra/269",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "intermediate_algebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/intermediate_algebra/248",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "intermediate_algebra",
+  "verdict": "minor",
+  "type": "unsupported_jump",
+  "quote": "If $ A = 0 $, then $ B > 0 $, so:",
+  "why": "Only the case A = 0 is examined; the case B = 0 is never ruled out."
+ },
+ {
+  "id": "train/intermediate_algebra/394",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "intermediate_algebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/intermediate_algebra/332",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "intermediate_algebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/intermediate_algebra/255",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "intermediate_algebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/intermediate_algebra/527",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "intermediate_algebra",
+  "verdict": "minor",
+  "type": "bad_logic",
+  "quote": "Since $ t \\ne 0 $ (as $ t = 0 $ corresponds to $ x = -7 $, which is a solution)",
+  "why": "Confused wording about setting aside the t = 0 root, though the algebra is correct."
+ },
+ {
+  "id": "train/intermediate_algebra/1021",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "intermediate_algebra",
+  "verdict": "major",
+  "type": "wrong_math",
+  "quote": "a^2\\overline{\\omega} + ab\\omega + ab\\overline{\\omega} + b^2.",
+  "why": "The expansion is false (first term is a^2), and the resulting a^2 omega^2 - ab + b^2 is then turned into a^2 - ab + b^2 by an invalid step."
+ },
+ {
+  "id": "train/intermediate_algebra/440",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "intermediate_algebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/intermediate_algebra/585",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "intermediate_algebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/intermediate_algebra/391",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "intermediate_algebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/intermediate_algebra/381",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "intermediate_algebra",
+  "verdict": "minor",
+  "type": "bad_logic",
+  "quote": "Also, since $ T > 0 $, we have:",
+  "why": "The lower bound on X follows from 250T < 1/3, not from T > 0."
+ },
+ {
+  "id": "train/intermediate_algebra/174",
+  "format": "principle",
+  "kind": "control",
+  "subject": "intermediate_algebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/intermediate_algebra/169",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "intermediate_algebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/intermediate_algebra/3",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "intermediate_algebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/intermediate_algebra/351",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "intermediate_algebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/intermediate_algebra/103",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "intermediate_algebra",
+  "verdict": "minor",
+  "type": "unsupported_jump",
+  "quote": "From the above, the possible values of $ f(25) $ are:",
+  "why": "Never checks that functions attaining 0, 50 and 1 actually exist."
+ },
+ {
+  "id": "train/intermediate_algebra/941",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "intermediate_algebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/intermediate_algebra/677",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "intermediate_algebra",
+  "verdict": "major",
+  "type": "wrong_math",
+  "quote": "- $ x^2 \\cdot 7 $: contributes $ 7x $",
+  "why": "x^2 times 7 is 7x^2, and the listed contributions (7x and 2px) contradict the formula b = 2 + 7p."
+ },
+ {
+  "id": "train/intermediate_algebra/998",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "intermediate_algebra",
+  "verdict": "major",
+  "type": "wrong_math",
+  "quote": "= \\sqrt{4} + \\sqrt{2} + \\sqrt{4} = 2 + \\sqrt{2} + 2 = 4 + \\sqrt{2}.",
+  "why": "3y + 3 = 4, not 2; the solution declares a contradiction and never identifies the error."
+ },
+ {
+  "id": "train/intermediate_algebra/624",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "intermediate_algebra",
+  "verdict": "major",
+  "type": "wrong_math",
+  "quote": "= 122 + 145 + 169 + 194 + 221 + 250 + 281 + 314 + 349 + 386 = 2495",
+  "why": "Most listed terms are wrong and sum to 2431, and the key claim that a_1..a_10 are equal is asserted without proof."
+ },
+ {
+  "id": "train/intermediate_algebra/545",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "intermediate_algebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/intermediate_algebra/733",
+  "format": "mathOnly",
+  "kind": "control",
+  "subject": "intermediate_algebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/intermediate_algebra/365",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "intermediate_algebra",
+  "verdict": "major",
+  "type": "wrong_math",
+  "quote": "F'(t) = (\\ln t)^2 + 2 \\ln t \\cdot \\frac{1}{t} - 2 \\ln t \\cdot \\frac{1}{t} + 2 \\cdot \\frac{1}{t} = (\\ln t)^2.",
+  "why": "The derivative computation is false: the written expression equals (ln t)^2 + 2/t."
+ },
+ {
+  "id": "train/intermediate_algebra/20",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "intermediate_algebra",
+  "verdict": "major",
+  "type": "wrong_math",
+  "quote": "This matches the numerator, so the decomposition is correct.",
+  "why": "-n^2+3n+1 does not match 4n^3-n^2-n+1, and the quintic is also mis-factored with an extra n."
+ },
+ {
+  "id": "train/intermediate_algebra/363",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "intermediate_algebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/number_theory/52",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "number_theory",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/number_theory/552",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "number_theory",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/number_theory/497",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "number_theory",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/number_theory/568",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "number_theory",
+  "verdict": "major",
+  "type": "wrong_math",
+  "quote": "Assign the smaller exponents to the smaller primes:",
+  "why": "This states the opposite of the correct minimization rule (larger exponents go on smaller primes) and contradicts the candidate's own computation."
+ },
+ {
+  "id": "train/number_theory/108",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "number_theory",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/number_theory/632",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "number_theory",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/number_theory/277",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "number_theory",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/number_theory/501",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "number_theory",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/number_theory/592",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "number_theory",
+  "verdict": "major",
+  "type": "wrong_math",
+  "quote": "Harold paints $1 \\mod 4$, Tanya $2 \\mod 4$, Ulysses $3 \\mod 4$.",
+  "why": "For (2,4,4) Harold paints 1 mod 2, which overlaps Ulysses, so the triple is wrongly declared valid and then silently swapped for (4,2,4) without checking permutations."
+ },
+ {
+  "id": "train/number_theory/366",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "number_theory",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/number_theory/787",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "number_theory",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/number_theory/339",
+  "format": "mathOnly",
+  "kind": "control",
+  "subject": "number_theory",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/number_theory/672",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "number_theory",
+  "verdict": "major",
+  "type": "wrong_math",
+  "quote": "$ 2k = 26 > 1997 $",
+  "why": "26 is not greater than 1997; the real obstruction to k=13 is that 13 exceeds v_167 = 12."
+ },
+ {
+  "id": "train/number_theory/453",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "number_theory",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/number_theory/575",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "number_theory",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/number_theory/554",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "number_theory",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/number_theory/764",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "number_theory",
+  "verdict": "minor",
+  "type": "none",
+  "quote": "We now find the smallest $ b $ such that $ b^3 \\le 197 $:",
+  "why": "It should say the largest b, although the resulting bound b <= 5 is correct."
+ },
+ {
+  "id": "train/number_theory/604",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "number_theory",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/number_theory/262",
+  "format": "principle",
+  "kind": "control",
+  "subject": "number_theory",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/number_theory/579",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "number_theory",
+  "verdict": "major",
+  "type": "bad_logic",
+  "quote": "then $a, b < 0$, which would imply $x, y < 0$, contradicting the requirement",
+  "why": "a < 0 only gives x < N/2, not x < 0, so the exclusion of negative factor pairs is invalid (the correct reason is ab < N^2)."
+ },
+ {
+  "id": "train/number_theory/429",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "number_theory",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/number_theory/549",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "number_theory",
+  "verdict": "minor",
+  "type": "unsupported_jump",
+  "quote": "So:\n$$\n6^{41} \\equiv 41 \\pmod{49}",
+  "why": "It never states that 6^41 is the inverse of 6 because 6^42 = 1 (likewise for 8), though the earlier step implies it."
+ },
+ {
+  "id": "train/number_theory/695",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "number_theory",
+  "verdict": "minor",
+  "type": "none",
+  "quote": "\\le \\frac{(1{,}000{,}000)^2}{1000}",
+  "why": "The displayed non-strict bound does not by itself give a contradiction; the needed strictness is only mentioned in a later note."
+ },
+ {
+  "id": "train/number_theory/572",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "number_theory",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/number_theory/674",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "number_theory",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/number_theory/624",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "number_theory",
+  "verdict": "minor",
+  "type": "unsupported_jump",
+  "quote": "The solution also includes a proof that the representation is unique.",
+  "why": "It refers to a proof that is not there, and never explains how remainder 2 is turned into digit -1."
+ },
+ {
+  "id": "train/number_theory/611",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "number_theory",
+  "verdict": "minor",
+  "type": "none",
+  "quote": "\\sum_{k=1}^{12} (k - 1) = 0 + 1 + 2 + \\cdots + 11",
+  "why": "The second sum is written without its log_8 r factor, which is restored on the next line."
+ },
+ {
+  "id": "train/number_theory/42",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "number_theory",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/number_theory/514",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "number_theory",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/number_theory/94",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "number_theory",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/number_theory/137",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "number_theory",
+  "verdict": "minor",
+  "type": "none",
+  "quote": "**Next column (two hundred sixty-fourths place):**",
+  "why": "Place values are misnamed (sixths, and 264 instead of 216), though the column addition is correct."
+ },
+ {
+  "id": "train/number_theory/73",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "number_theory",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/number_theory/60",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "number_theory",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/number_theory/600",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "number_theory",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/number_theory/221",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "number_theory",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/number_theory/567",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "number_theory",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/number_theory/583",
+  "format": "mathOnly",
+  "kind": "control",
+  "subject": "number_theory",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/number_theory/126",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "number_theory",
+  "verdict": "major",
+  "type": "wrong_math",
+  "quote": "n! - 1 \\equiv -1 \\pmod{n+1}.",
+  "why": "This congruence is false when n+1 is prime; what was needed is n! + n = n! - 1 mod n+1."
+ },
+ {
+  "id": "train/number_theory/83",
+  "format": "mistake",
+  "kind": "control",
+  "subject": "number_theory",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/number_theory/500",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "number_theory",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/number_theory/24",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "number_theory",
+  "verdict": "minor",
+  "type": "none",
+  "quote": "then every positive multiple $ kx $ is at least $ 9 $, and the smallest two-digit multiple is $ 10 $",
+  "why": "For x = 9 the count floor(99/x) wrongly includes the one-digit multiple 9 (no effect on the result), and an unneeded real-number case hedges the answer."
+ },
+ {
+  "id": "train/number_theory/97",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "number_theory",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/number_theory/619",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "number_theory",
+  "verdict": "major",
+  "type": "wrong_math",
+  "quote": "$ s = 5 $: $ 57 - 5(5) = 22 $, $ j = 5.5 $ (not whole number)",
+  "why": "57-25 is 32, all three values of b are miscomputed, and the text contradicts itself before asserting the answer."
+ },
+ {
+  "id": "train/number_theory/473",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "number_theory",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/prealgebra/365",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "prealgebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/prealgebra/1122",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "prealgebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/prealgebra/349",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "prealgebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/prealgebra/859",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "prealgebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/prealgebra/493",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "prealgebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/prealgebra/576",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "prealgebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/prealgebra/539",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "prealgebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/prealgebra/410",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "prealgebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/prealgebra/872",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "prealgebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/prealgebra/494",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "prealgebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/prealgebra/388",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "prealgebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/prealgebra/453",
+  "format": "principle",
+  "kind": "control",
+  "subject": "prealgebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/prealgebra/66",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "prealgebra",
+  "verdict": "major",
+  "type": "wrong_math",
+  "quote": "**138**: Divisible by 8 and 3 \u2192 **Valid**",
+  "why": "138 and 148 are not divisible by 8 (and 130 is called divisible by 3), and the block counts 5+4+5+3+3+1 actually sum to 21, not 19."
+ },
+ {
+  "id": "train/prealgebra/217",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "prealgebra",
+  "verdict": "major",
+  "type": "wrong_math",
+  "quote": "The total value of the coins is $ S = 24p + 20k + 15d + 25q $",
+  "why": "Coin values are completely wrong (a penny is not 24 cents, etc.), and the later steps mix these with differences from a quarter."
+ },
+ {
+  "id": "train/prealgebra/1068",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "prealgebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/prealgebra/678",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "prealgebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/prealgebra/999",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "prealgebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/prealgebra/386",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "prealgebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/prealgebra/720",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "prealgebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/prealgebra/764",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "prealgebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/prealgebra/6",
+  "format": "mathOnly",
+  "kind": "control",
+  "subject": "prealgebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/prealgebra/447",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "prealgebra",
+  "verdict": "minor",
+  "type": "unsupported_jump",
+  "quote": "Since $x \\le y$, the only way to have $8 > 4$ as two of these sums is:",
+  "why": "x<=y alone does not exclude 8=x+y, 4=2x (that needs xy=8), and the axis-parallel justification is hand-waved."
+ },
+ {
+  "id": "train/prealgebra/177",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "prealgebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/prealgebra/203",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "prealgebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/prealgebra/506",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "prealgebra",
+  "verdict": "minor",
+  "type": "junk",
+  "quote": "This solution follows the same logical steps as the original, with exact numbers and clear explanations of the operations performed.",
+  "why": "Stray meta sentence referring to an unseen original; the math is correct."
+ },
+ {
+  "id": "train/prealgebra/773",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "prealgebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/prealgebra/429",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "prealgebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/prealgebra/746",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "prealgebra",
+  "verdict": "minor",
+  "type": "bad_logic",
+  "quote": "the ones digits $0$ through $5$ occur once in each of $00$\u2013$19$ and once more in $20$\u2013$25$",
+  "why": "Loosely worded: they occur once in each of the two decades 00-09 and 10-19 (twice in 00-19), though the count of 3 is right."
+ },
+ {
+  "id": "train/prealgebra/1128",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "prealgebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/prealgebra/226",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "prealgebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/prealgebra/633",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "prealgebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/prealgebra/233",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "prealgebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/prealgebra/117",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "prealgebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/prealgebra/648",
+  "format": "mathOnly",
+  "kind": "control",
+  "subject": "prealgebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/prealgebra/397",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "prealgebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/prealgebra/242",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "prealgebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/prealgebra/928",
+  "format": "mistake",
+  "kind": "control",
+  "subject": "prealgebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/prealgebra/427",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "prealgebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/prealgebra/99",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "prealgebra",
+  "verdict": "minor",
+  "type": "junk",
+  "quote": "Let's go through the solution step-by-step, as requested, in the same order and with the exact wording and equations as provided.",
+  "why": "Stray meta preamble referring to a provided solution; the math is correct."
+ },
+ {
+  "id": "train/prealgebra/69",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "prealgebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/prealgebra/612",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "prealgebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/prealgebra/46",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "prealgebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/prealgebra/860",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "prealgebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/prealgebra/1120",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "prealgebra",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/precalculus/467",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "precalculus",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/precalculus/358",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "precalculus",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/precalculus/71",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "precalculus",
+  "verdict": "minor",
+  "type": "unsupported_jump",
+  "quote": "Thus, there is exactly one solution $c \\in (0, 1)$. Since $\\cos\\theta > 0$",
+  "why": "Roots of the cubic with cos(theta) <= 0 are never ruled out."
+ },
+ {
+  "id": "train/precalculus/600",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "precalculus",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/precalculus/540",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "precalculus",
+  "verdict": "major",
+  "type": "wrong_math",
+  "quote": "\\overline{z} \\cdot \\frac{1}{z} = \\frac{r}{r^2}e^{-2i\\theta} = \\frac{1}{r}e^{-2i\\theta}.",
+  "why": "The product is e^{-2i theta}, the extra 1/r is then silently dropped, and |z+1/z|^2 is also first computed wrongly as r^2+1/r^2+2."
+ },
+ {
+  "id": "train/precalculus/243",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "precalculus",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/precalculus/426",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "precalculus",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/precalculus/670",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "precalculus",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/precalculus/48",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "precalculus",
+  "verdict": "major",
+  "type": "wrong_math",
+  "quote": "(-9x + 2y + 6)^2 = 81x^2 - 36xy + 16y^2 - 108x + 24y + 36,",
+  "why": "The y^2 coefficient is 4, so the final equation has 28y^2 instead of 16y^2 and its coefficients sum to 1393, not 1381."
+ },
+ {
+  "id": "train/precalculus/442",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "precalculus",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/precalculus/712",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "precalculus",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/precalculus/104",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "precalculus",
+  "verdict": "major",
+  "type": "bad_logic",
+  "quote": "Since $ \\cos(\\pi/12) > 0 $, this is equivalent to: $$ \\cos\\left( \\frac{\\pi k}{n} \\right) \\ge \\cos\\left( \\frac{\\pi}{12} \\right).",
+  "why": "Dropping the absolute value is not an equivalence, and the next line then includes k >= 11n/12, which violates the stated inequality."
+ },
+ {
+  "id": "train/precalculus/110",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "precalculus",
+  "verdict": "minor",
+  "type": "wrong_math",
+  "quote": "Counting both $0^\\circ$ and $180^\\circ$ would give $45$ terms",
+  "why": "Including both endpoints would give 46 terms; this is only a side remark."
+ },
+ {
+  "id": "train/precalculus/10",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "precalculus",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/precalculus/561",
+  "format": "mathOnly",
+  "kind": "control",
+  "subject": "precalculus",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/precalculus/54",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "precalculus",
+  "verdict": "major",
+  "type": "wrong_math",
+  "quote": "t^4 + t^2 + 1 = (t^2 - 1)^2 + 2t^2 + 2",
+  "why": "This identity is false (the right side is t^4+3), stated inside an abandoned x^2-y^2 detour."
+ },
+ {
+  "id": "train/precalculus/286",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "precalculus",
+  "verdict": "minor",
+  "type": "none",
+  "quote": "Fixing an angle while allowing the distance and the other angle to vary generally sweeps out a cone.",
+  "why": "Loose: fixing theta gives a half-plane, not a cone."
+ },
+ {
+  "id": "train/precalculus/469",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "precalculus",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/precalculus/612",
+  "format": "principle",
+  "kind": "control",
+  "subject": "precalculus",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/precalculus/658",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "precalculus",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/precalculus/504",
+  "format": "mistake",
+  "kind": "control",
+  "subject": "precalculus",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/precalculus/59",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "precalculus",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/precalculus/244",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "precalculus",
+  "verdict": "major",
+  "type": "wrong_math",
+  "quote": "\\frac{10000}{\\pi} \\approx \\frac{10000}{3.14159} \\approx 3184.15",
+  "why": "The value is about 3183.10, and the stated 3184.15 contradicts ending the integer range at 3183."
+ },
+ {
+  "id": "train/precalculus/295",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "precalculus",
+  "verdict": "major",
+  "type": "wrong_math",
+  "quote": "\\cos^5\\theta = \\frac{10\\cos\\theta + 5\\cos 3\\theta + 5\\cos 5\\theta}{16}.",
+  "why": "The cos 5theta coefficient is wrong, the listed coefficients contradict it, and their squares sum to 51/256, not the boxed 63/128."
+ },
+ {
+  "id": "train/precalculus/240",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "precalculus",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/precalculus/192",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "precalculus",
+  "verdict": "major",
+  "type": "bad_logic",
+  "quote": "we have $ \\sin\\left( \\frac{\\pi}{n} \\right) < 1 $, so: $$ \\frac{n}{4} > 1",
+  "why": "The inference is invalid (and sin(pi/2)=1), and no upper bound on n is ever established before testing only 4 to 7."
+ },
+ {
+  "id": "train/precalculus/665",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "precalculus",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/precalculus/507",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "precalculus",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/precalculus/228",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "precalculus",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/precalculus/402",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "precalculus",
+  "verdict": "major",
+  "type": "wrong_math",
+  "quote": "From $ \\sin(18t) = \\sin t $: $ \\alpha = \\frac{m}{17} $ for $ 1 \\leq m \\leq 16 $",
+  "why": "This contradicts Step 2 (that equation gives even/17 and odd/19), and the geometric-sum middle expression (e^{17it}-1)/(e^{it}-1) is also false."
+ },
+ {
+  "id": "train/precalculus/731",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "precalculus",
+  "verdict": "minor",
+  "type": "unsupported_jump",
+  "quote": "$ \\csc 50^\\circ $ is irrational (as shown in the solution)",
+  "why": "Irrationality is never shown, though it only affects an extra uniqueness remark."
+ },
+ {
+  "id": "train/precalculus/64",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "precalculus",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/precalculus/18",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "precalculus",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/precalculus/204",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "precalculus",
+  "verdict": "major",
+  "type": "wrong_math",
+  "quote": "= 2688 - 2016t - 2688t + 495t^2 + 660t^2 - 495t^3",
+  "why": "The expansion has wrong terms (should be -2704t and 2028t^2) and does not equal the simplified line that follows."
+ },
+ {
+  "id": "train/precalculus/500",
+  "format": "mathOnly",
+  "kind": "control",
+  "subject": "precalculus",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/precalculus/552",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "precalculus",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/precalculus/738",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "precalculus",
+  "verdict": "major",
+  "type": "wrong_math",
+  "quote": "= q^3 + 4q^2 + 5q + 2.",
+  "why": "The expansion should be 2q^3+5q^2+4q+1, and the resulting wrong cubic is then claimed to have roots 0 and 11 +/- 4sqrt7."
+ },
+ {
+  "id": "train/precalculus/684",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "precalculus",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/precalculus/307",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "precalculus",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/precalculus/625",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "precalculus",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/precalculus/570",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "precalculus",
+  "verdict": "major",
+  "type": "wrong_math",
+  "quote": "since $m^2 \\equiv 1 \\pmod{m}$",
+  "why": "m^2 is 0 mod m, so m^2-1 is -1 mod m, and the divisibility argument is false."
+ },
+ {
+  "id": "train/precalculus/247",
+  "format": "principle",
+  "kind": "rewrite",
+  "subject": "precalculus",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ },
+ {
+  "id": "train/precalculus/273",
+  "format": "mathOnly",
+  "kind": "rewrite",
+  "subject": "precalculus",
+  "verdict": "major",
+  "type": "wrong_math",
+  "quote": "\\sin{x} - 2c - \\frac{3\\sin{x}}{c} = \\sin{x} - 2c - 3\\sin{x}",
+  "why": "The 1/c is dropped, sine is called negative on (pi/2,pi), and a zero is then claimed there across a discontinuity despite f<0."
+ },
+ {
+  "id": "train/precalculus/160",
+  "format": "mistake",
+  "kind": "rewrite",
+  "subject": "precalculus",
+  "verdict": "ok",
+  "type": "none",
+  "quote": "",
+  "why": ""
+ }
+]

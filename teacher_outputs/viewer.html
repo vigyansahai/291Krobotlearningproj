@@ -6,6 +6,7 @@
 <title>Teacher outputs</title>
 <!-- Keep this file next to mathOnly.jsonl, principle.jsonl, mistake.jsonl and solutions.jsonl.
      Open it and pick those four files, or run `python -m http.server` in the folder to load them automatically.
+     Optional fifth file: student_samples.jsonl (export_samples.py), the student's attempts at some problems.
      Math and markdown rendering use CDN scripts, so it needs internet. -->
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
@@ -24,10 +25,14 @@
   nav { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin-bottom: 12px; }
   button, select, input { font: inherit; padding: 4px 10px; }
   pre.raw { white-space: pre-wrap; }
+  .tries { display: flex; flex-wrap: wrap; gap: 4px; margin: 8px 0; }
+  .tries button { min-width: 40px; border: 2px solid; border-radius: 6px; background: #fff; cursor: pointer; }
+  .tries .ok { border-color: #15803d; } .tries .bad { border-color: #b91c1c; }
+  .tries button.on { background: #18181b; color: #fff; }
 </style>
 </head>
 <body>
-<div class="box" id="loader">Select the .jsonl files (all four at once):
+<div class="box" id="loader">Select the .jsonl files (all at once):
   <input type="file" id="files" multiple accept=".jsonl"></div>
 <div id="app" hidden>
   <div class="box" id="costs"></div>
@@ -38,14 +43,18 @@
   </nav>
   <div class="box" id="problem"></div>
   <div class="cols" id="outputs"></div>
+  <div id="student" hidden>
+    <div class="box" id="stats" style="margin-top: 12px"></div>
+    <div class="cols" id="attempts"></div>
+  </div>
 </div>
 <script>
 // GPT-6 Luna standard prices, USD per 1M tokens (developers.openai.com/api/docs/models/gpt-6-luna, Dec 2026).
 const PRICE = { input: 0.10, cached: 0.01, cacheWrite: 0.125, output: 0.50 };
 const FORMATS = ["mathOnly", "principle", "mistake"];
 const POOL_SIZE = 2100;  // problems in splits/train_pool.jsonl
-const data = { mathOnly: {}, principle: {}, mistake: {}, solutions: {} };
-let ids = [], current = 0;
+const data = { mathOnly: {}, principle: {}, mistake: {}, solutions: {}, student_samples: {} };
+let ids = [], current = 0, picked = new Set();  // picked: student attempts on screen
 const $ = id => document.getElementById(id);
 
 function cost(u) {  // output_tokens already includes the reasoning tokens
@@ -81,15 +90,21 @@ function addFile(name, text) {
   const key = name.replace(/\.jsonl$/, "");
   if (!(key in data)) return;
   data[key] = {};
-  for (const line of text.split("\n")) if (line.trim()) { const r = JSON.parse(line); data[key][r.id] = r; }
+  for (const line of text.split("\n")) if (line.trim()) {
+    const r = JSON.parse(line);
+    if (key === "student_samples") (data[key][r.id] ||= []).push(r);  // several attempts per problem
+    else data[key][r.id] = r;
+  }
 }
 
 function start() {
   ids = [...new Set(FORMATS.flatMap(f => Object.keys(data[f])))].sort();
+  const has = id => id in data.student_samples;
+  ids.sort((a, b) => has(b) - has(a));  // problems with student attempts first
   if (!ids.length) return;
-  $("loader").hidden = Object.values(data).every(d => Object.keys(d).length);
+  $("loader").hidden = [...FORMATS, "solutions"].every(k => Object.keys(data[k]).length);
   $("app").hidden = false;
-  $("pick").innerHTML = ids.map((id, i) => `<option value="${i}">${id}</option>`).join("");
+  $("pick").innerHTML = ids.map((id, i) => `<option value="${i}">${data.student_samples[id] ? "\u2605 " : ""}${id}</option>`).join("");
   showCosts();
   show(0);
 }
@@ -125,7 +140,9 @@ function show(i) {
   $("pick").value = current;
   $("pos").textContent = `${current + 1} / ${ids.length}`;
   $("problem").innerHTML = `<h2>${id}</h2><div class="meta">${any.subject} &middot; ${any.level}</div>
-    ${render(any.question)}<div><b>Answer key:</b> ${render("$" + any.gold + "$")}</div>`;
+    ${render(any.question)}<div><b>Answer key:</b> ${render("$" + any.gold + "$")}</div>${studentLine(id)}`;
+  picked = examples(data.student_samples[id] || []);
+  showStudent();
   const card = (title, meta, body) => `<div class="box"><h2>${title}</h2><div class="meta">${meta}</div>${body}</div>`;
   $("outputs").innerHTML = card("Official solution", "MATH dataset",
       official ? render(official) : "<p>Load solutions.jsonl to see this.</p>") +
@@ -139,6 +156,69 @@ function show(i) {
         (${u.output_tokens_details?.reasoning_tokens || 0} reasoning) &middot; ${(r.solution || "").length} chars`,
         r.solution ? render(r.solution) : "<p><b>No &lt;solution&gt; tags; full response:</b></p>" + render(r.response));
     }).join("");
+}
+
+// Contents of the last \boxed{...}, allowing nested braces.
+function lastBoxed(text) {
+  const start = text.lastIndexOf("\\boxed{");
+  if (start < 0) return null;
+  for (let j = start + 7, depth = 1; j < text.length; j++) {
+    if (text[j] === "{") depth++;
+    if (text[j] === "}" && --depth === 0) return text.slice(start + 7, j);
+  }
+  return null;
+}
+
+function studentLine(id) {
+  const tries = data.student_samples[id];
+  if (!tries) return "";
+  const right = tries.filter(r => r.correct).length;
+  return `<div><b>Qwen3-0.6B:</b> ${right}/${tries.length} attempts correct (details below)</div>`;
+}
+
+// Shown by default: one correct attempt and one with the most common wrong answer.
+function examples(tries) {
+  const wrong = tries.filter(r => !r.correct), count = r => wrong.filter(w => lastBoxed(w.response) === lastBoxed(r.response)).length;
+  const common = [...wrong].sort((a, b) => count(b) - count(a))[0];
+  return new Set([tries.find(r => r.correct), common].filter(Boolean).map(r => r.sample));
+}
+
+function showStudent() {
+  const tries = data.student_samples[ids[current]] || [];
+  $("student").hidden = !tries.length;
+  if (!tries.length) return;
+  const n = tries.length, right = tries.filter(r => r.correct).length;
+  const passAt = k => {  // chance that at least one of k attempts drawn from these n is correct
+    let miss = 1;
+    for (let i = 0; i < k; i++) miss *= Math.max(n - right - i, 0) / (n - i);
+    return (100 * (1 - miss)).toFixed(0) + "%";
+  };
+  const answers = {};
+  for (const r of tries) {
+    const a = lastBoxed(r.response) ?? "(no boxed answer)";
+    answers[a] ||= { times: 0, correct: r.correct };
+    answers[a].times++;
+  }
+  const rows = Object.entries(answers).sort((a, b) => b[1].times - a[1].times).map(([a, v]) =>
+    `<tr><td>${a.startsWith("(") ? a : render("$" + a + "$")}</td><td>${v.times}</td>
+     <td class="${v.correct ? "ok" : "bad"}">${v.correct ? "correct" : "wrong"}</td></tr>`).join("");
+  $("stats").innerHTML = `<h2>Qwen3-0.6B: ${right}/${n} correct</h2>
+    <div class="meta">pass@1 ${passAt(1)} &middot; pass@4 ${passAt(4)} &middot; pass@16 ${passAt(Math.min(16, n))} &middot;
+    ${tries.filter(r => r.truncated).length} cut off at the token limit &middot;
+    mean ${Math.round(tries.reduce((a, r) => a + r.n_tokens, 0) / n)} tokens</div>
+    <div class="tries">${tries.map(r => `<button data-s="${r.sample}" title="${r.correct ? "correct" : "wrong"}"
+      class="${r.correct ? "ok" : "bad"}${picked.has(r.sample) ? " on" : ""}">${r.sample + 1}</button>`).join("")}</div>
+    <div class="meta">Click an attempt number to show or hide it (green border = correct, red = wrong).</div>
+    <table><tr><th>final answer</th><th>times</th><th></th></tr>${rows}</table>`;
+  for (const b of $("stats").querySelectorAll(".tries button")) b.onclick = () => {
+    const s = +b.dataset.s;
+    picked.has(s) ? picked.delete(s) : picked.add(s);
+    showStudent();
+  };
+  $("attempts").innerHTML = tries.filter(r => picked.has(r.sample)).map(r =>
+    `<div class="box"><h2>Attempt ${r.sample + 1}</h2><div class="meta">
+     <span class="${r.correct ? "ok" : "bad"}">${r.correct ? "correct" : "wrong"}</span> &middot; ${r.n_tokens} tokens
+     ${r.truncated ? "&middot; cut off" : ""}</div>${render(r.response)}</div>`).join("");
 }
 
 $("files").onchange = async e => {

@@ -21,12 +21,29 @@ short LoRA update. Read [HANDOFF.md](HANDOFF.md) for goals, decisions, experimen
 - `teacher.py` – calls GPT-6 Luna (`gpt-6-luna`, high reasoning) with `prompts/{mathOnly,principle,mistake}.md`
   plus one `train_pool` problem; appends to `teacher_outputs/<format>.jsonl`. Costs money: ask before running
   it without `--dry-run`.
+- `prompts/layout.md` – 0.6B's own answer layout; `teacher.py --layout` appends it (`--out-dir` keeps test runs
+  out of `teacher_outputs/`).
+- `rewrite.py` / `run_rewrite.sbatch` – Qwen rewrites Luna's solutions in its own words, `whole` at once or in
+  `pieces` (`prompts/rewrite{,_piece}.md`, no layout guide). Code appends Luna's final answer, so `correct: true`
+  there says nothing about the steps. Output goes to `rewrites/v3/<mode>/<model>/<format>.jsonl`, raw samples to the
+  git-ignored `results/rewrite/<jobid>/`. `--balanced` takes problems round robin over subjects.
+  `check_rewrites.py <raw folders>` prints rough text checks.
+- `fix_rewrites.py` – Luna checks the full rewrites and patches only wrong lines (`prompts/fix.md`); output in
+  `rewrites/full/fixed/<format>.jsonl`. Costs money (all 3,000 cost $1.12). On a graded sample it flagged 38 of 40
+  serious errors; `rewrites/full/judgments_sample.json` holds that grading.
+- `splits/train_rewrite.jsonl` – the 985 `train_ready` problems with a fixed rewrite in all three formats.
+- `run_controller.sbatch` / `student/controller-v100.json` – LoRA controller run on one V100 (float16, vLLM share 0.6;
+  LoRA stays rank 4). vLLM's LoRA request evaluates ~3x slower than plain weights (771 vs 2,550 tok/s); copying the
+  merged weights into a non-LoRA engine with `model.load_weights` takes 0.5 s and runs at full speed
+  (`results/controller/merge-bench/bench.py`, git-ignored). Not yet wired into `student/vllm_eval.py`.
+- `similarity.py <folders>` – 0.6B's loss on each folder's solutions (style distance, CPU).
 - `split_correct.py` – keeps only usable teacher rows in `teacher_outputs/<format>.jsonl` (others move to
   `teacher_outputs/rejected/`) and writes `splits/train_ready.jsonl` (usable in all three formats) and
   `splits/train_rerun.jsonl`. Train only on ids in `train_ready`; it grows after reruns. Rows with `regraded: true`
   were rejected by `is_correct` for formatting only (matrix row spacing, `M =`, trailing period, choice letter).
 - `teacher_outputs/viewer.html` – browse the three teacher outputs next to the official solution, with API costs;
   `export_solutions.py` writes the `teacher_outputs/solutions.jsonl` it needs.
+  `export_samples.py` writes the optional `student_samples.jsonl` (0.6B's 16 attempts at the test problems).
 - `run_baseline.sbatch` – Slurm job: one vLLM process per allocated GPU (1-4), both models in turn.
 - `summarize.py <job folder>` – merges shard outputs in `results/math_full/<jobid>/` and prints accuracy tables.
 - `baseline_mlx.py` – original Apple-Silicon script, reference only.
