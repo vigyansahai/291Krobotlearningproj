@@ -1,0 +1,1 @@
+Solve the problem step by step. Begin by stating the general rule or method this kind of problem uses and why it works, and name the rule at each step where you use it. Put your final answer in \boxed{}.

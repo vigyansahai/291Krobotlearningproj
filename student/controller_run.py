@@ -1,6 +1,7 @@
 """Connect the upstream controller loop to a durable Student training history."""
 
 import json
+from dataclasses import replace
 from pathlib import Path
 
 from student.checkpoint_eval import ROOT, Stop, frozen_json, sha256
@@ -49,6 +50,9 @@ class ControllerRun:
                                "inputs_sha256": {name: sha256(ROOT / name) for name in paths}})
 
         base, runtime = local_base(model_dir, config["dtype"], config["device"])
+        # Recompute activations in backward: long examples otherwise don't fit next to the vLLM evaluator.
+        if config.get("gradient_checkpointing"):
+            base = replace(base, gradient_checkpointing=True)
         training = output / "training"
         checkpoint = max((path.parent for path in training.glob("step-*/checkpoint.json")), default=None)
         if checkpoint is None:
@@ -60,7 +64,7 @@ class ControllerRun:
         if config.get("eval_backend", "transformers") == "vllm":
             from student.vllm_eval import VLLMEvaluator
             self.vllm = VLLMEvaluator(model_dir, config["dtype"], lora.rank, config.get("eval_samples", 4),
-                                      config.get("vllm_gpu_memory", 0.35))
+                                      config.get("vllm_gpu_memory", 0.35), config.get("vllm_merge", False))
         state = self.backend.state
         steps = log[-1]["student"]["global"]["steps"] if log else 0
         ahead = state is not None and int(state.round.id) == len(log)

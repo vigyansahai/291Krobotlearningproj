@@ -28,5 +28,7 @@
   "reward_batch_size": 1,
   "eval_backend": "vllm",
   "eval_samples": 4,
-  "vllm_gpu_memory": 0.6
+  "vllm_gpu_memory": 0.4,
+  "vllm_merge": true,
+  "gradient_checkpointing": true
 }

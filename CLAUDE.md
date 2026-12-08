@@ -35,7 +35,18 @@ short LoRA update. Read [HANDOFF.md](HANDOFF.md) for goals, decisions, experimen
 - `run_controller.sbatch` / `student/controller-v100.json` – LoRA controller run on one V100 (float16, vLLM share 0.6;
   LoRA stays rank 4). vLLM's LoRA request evaluates ~3x slower than plain weights (771 vs 2,550 tok/s); copying the
   merged weights into a non-LoRA engine with `model.load_weights` takes 0.5 s and runs at full speed
-  (`results/controller/merge-bench/bench.py`, git-ignored). Not yet wired into `student/vllm_eval.py`.
+  (`results/controller/merge-bench/bench.py`, git-ignored). `vllm_merge` in the config turns this on; the config
+  also sets `gradient_checkpointing`, without which long examples run out of memory next to vLLM.
+- `sft_compare.py` / `run_sft.sbatch` – one SFT pass per dataset and style, scored on `reward` after 100/250/500/985
+  updates (`sft_compare.py report`; `STUDENT=Qwen3-1.7B` changes the student). Data: `luna`, `rewrite`, `qwen17`
+  (1.7B's own correct answers, `make_qwen17_data.py`), `qwen32`, `teacher17`. Raw `results/sft*/` is git-ignored;
+  `results/sft_summary.txt` has the table.
+- `teacher_qwen32.py` – Qwen3-32B (OpenRouter, `OPENROUTER_API_KEY` in `.env`) as the teacher; writes
+  `teacher_outputs/qwen32/` and `splits/train_qwen32.jsonl`. Costs money: ask first. Qwen needed one sentence added to
+  the principle/mistake prompts, or it wrote the lesson outside the `<solution>` tags.
+- `teacher_qwen17.py` / `run_teacher_qwen17.sbatch` – Qwen3-1.7B as the teacher writing the three styles itself
+  (`prompts/small/`, the usual prompt plus a style sentence); data in `teacher_outputs/teacher17/` and
+  `splits/train_teacher17.jsonl`, SFT option `teacher17`. The sbatch does generation and SFT; 1-3 copies share it.
 - `similarity.py <folders>` – 0.6B's loss on each folder's solutions (style distance, CPU).
 - `split_correct.py` – keeps only usable teacher rows in `teacher_outputs/<format>.jsonl` (others move to
   `teacher_outputs/rejected/`) and writes `splits/train_ready.jsonl` (usable in all three formats) and
@@ -52,7 +63,9 @@ short LoRA update. Read [HANDOFF.md](HANDOFF.md) for goals, decisions, experimen
 
 ## Environment (UCSB cluster, Slurm)
 - GPU partition `gpu`: 14 nodes x 4 V100 32GB, mostly busy. Code must work with 1-4 GPUs, so scale by
-  sharding over `CUDA_VISIBLE_DEVICES`, not by assuming 4 GPUs.
+  sharding over `CUDA_VISIBLE_DEVICES`, not by assuming 4 GPUs. Slurm runs `sched/builtin` (no backfill): a pending
+  higher-priority job holds back ours even when a GPU is free, so put a whole pipeline in one job rather than queueing
+  step by step.
 - V100 has no bf16: use float16. vLLM is pinned to 0.10.2 because 0.20+ dropped V100 (sm_70).
 - On V100, vLLM's V1 engine (FlexAttention) ran at ~5 tok/s; the sbatch defaults to the V0 engine (`VLLM_USE_V1=0`).
 - Setup: `conda create -p .venv python=3.12`, then `.venv/bin/pip install "vllm==0.10.2" "transformers==4.56.2"

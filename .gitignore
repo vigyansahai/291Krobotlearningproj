@@ -28,3 +28,5 @@ venv/
 /eci_backups/
 /.codex/
 /.agents/
+results/sft*/
+results/teacher_qwen17/

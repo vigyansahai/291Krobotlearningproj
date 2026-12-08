@@ -1,0 +1,19 @@
+0.6B student, one SFT pass, accuracy on splits/reward.jsonl (360 problems x 4 samples). Not the test set.
+Made with: python sft_compare.py report. qwen32 principle/mistake trained on 705 problems (splits file now has 704).
+
+untrained: 16.2%, 17.0% (two sampling seeds)
+
+data    format         @100    @250    @500    @985
+luna    mathOnly      19.7%   10.3%    7.5%    6.6%
+rewrite mathOnly      16.4%   13.7%   12.2%   12.8%
+luna    principle     18.3%   11.9%    8.8%    7.4%
+rewrite principle     17.6%   12.9%   10.6%   10.1%
+luna    mistake       17.2%    7.8%    7.6%    6.8%
+rewrite mistake       15.6%   10.3%    9.7%    9.3%
+qwen17                19.5%   19.7%   20.9%   20.6%
+qwen32 mathOnly       15.9%   14.1%   12.6%   14.5%  (last = @704)
+qwen32 principle      16.9%   15.7%   13.5%   14.0%  (last = @705)
+qwen32 mistake        19.4%   17.8%   18.5%   18.3%  (last = @705)
+teacher17 mathOnly    18.5%       -       -       -  (last = @236: 20.7%)
+teacher17 principle   18.8%       -       -       -  (last = @236: 19.8%)
+teacher17 mistake     19.2%       -       -       -  (last = @236: 19.0%)
