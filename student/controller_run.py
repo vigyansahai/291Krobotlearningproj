@@ -38,8 +38,9 @@ class ControllerRun:
                 or config["training_prompt"] not in ("A", "B")
                 or type(self.reward_seed) is not int or not 0 <= self.reward_seed < 2**63 - 10000):
             raise ValueError("Invalid Student batch, length, seed or prompt settings")
-        paths = ("splits/train_ready.jsonl", "splits/reward.jsonl", "teacher_outputs/mathOnly.jsonl",
-                 "teacher_outputs/principle.jsonl", "teacher_outputs/mistake.jsonl", "teacher_outputs/solutions.jsonl",
+        from student.data import TEACHER_DIR, TRAIN_SPLIT
+        paths = (f"splits/{TRAIN_SPLIT}.jsonl", "splits/reward.jsonl", f"{TEACHER_DIR}/mathOnly.jsonl",
+                 f"{TEACHER_DIR}/principle.jsonl", f"{TEACHER_DIR}/mistake.jsonl", "teacher_outputs/solutions.jsonl",
                  "student/templates/qwen3_training.jinja")
         manifest = output / "student-config.json"
         if log and (not manifest.exists() or any("student" not in row for row in log)):

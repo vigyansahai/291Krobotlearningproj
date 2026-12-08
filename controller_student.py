@@ -22,9 +22,10 @@ def read_jsonl(path):
 def load_examples():
     """{format: {problem id: example}} for the train_ready problems (all three formats usable), plus "official":
     MATH's own solutions to the same problems (a baseline)."""
-    ready = {r["id"]: r for r in read_jsonl("splits/train_ready.jsonl")}
+    from student.data import TEACHER_DIR, TRAIN_SPLIT
+    ready = {r["id"]: r for r in read_jsonl(f"splits/{TRAIN_SPLIT}.jsonl")}
     examples = {fmt: {r["id"]: {k: r[k] for k in ["id", "subject", "level", "format", "question", "solution"]}
-                      for r in read_jsonl(f"teacher_outputs/{fmt}.jsonl") if r["id"] in ready}
+                      for r in read_jsonl(f"{TEACHER_DIR}/{fmt}.jsonl") if r["id"] in ready}
                 for fmt in FORMATS}
     examples["official"] = {r["id"]: {**{k: ready[r["id"]][k] for k in ["id", "subject", "level", "question"]},
                                       "format": "official", "solution": r["official_solution"]}

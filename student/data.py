@@ -1,12 +1,16 @@
 """Load candidate SFT samples from the project's existing JSONL files."""
 
 import json
+import os
 import re
 from collections.abc import Sequence
 from pathlib import Path
 
 
 _ROOT = Path(__file__).resolve().parents[1]
+# Train on another data set, e.g. the Qwen rewrites: TEACHER_DIR=rewrites/full/fixed TRAIN_SPLIT=train_rewrite
+TEACHER_DIR = os.environ.get("TEACHER_DIR", "teacher_outputs")
+TRAIN_SPLIT = os.environ.get("TRAIN_SPLIT", "train_ready")
 _SOURCE_FILES = {
     "mathOnly": "mathOnly.jsonl",
     "principle": "principle.jsonl",
@@ -46,7 +50,7 @@ def _read_index(path: Path) -> dict[str, tuple[dict, str]]:
 
 def load_samples(
     strategy: str,
-    split: str = "train_ready",
+    split: str = TRAIN_SPLIT,
     question_ids: Sequence[str] | None = None,
 ) -> list[dict]:
     """Return ID and user/assistant messages, preserving the selected ID order.
@@ -79,7 +83,7 @@ def load_samples(
             seen.add(question_id)
             selected.append(question_id)
 
-    source_path = _ROOT / "teacher_outputs" / _SOURCE_FILES[strategy]
+    source_path = _ROOT / ("teacher_outputs" if strategy == "human" else TEACHER_DIR) / _SOURCE_FILES[strategy]
     answers = _read_index(source_path)
     solution_field = "official_solution" if strategy == "human" else "solution"
     samples = []
